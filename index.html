@@ -37,10 +37,10 @@
       </div>
       <div>
         <h1 class="font-extrabold text-sm text-slate-800 tracking-tight flex items-center gap-1.5">
-          <span id="appTitle">ABG Master Pro</span>
+          ABG Master Pro
           <span class="bg-violet-100 text-violet-700 text-[10px] font-bold px-1.5 py-0.5 rounded border border-violet-200">v7.0</span>
         </h1>
-        <p id="appSubtitle" class="text-[9px] text-slate-400 font-medium">ABG &amp; ECG Practice Workbench</p>
+        <p class="text-[9px] text-slate-400 font-medium">ABG &amp; ECG Practice Workbench</p>
       </div>
     </div>
 
@@ -52,12 +52,6 @@
       <button id="tabECG" onclick="switchModule('ECG')" class="px-2.5 py-1 rounded-md text-xs font-bold transition flex items-center gap-1">
         🫀 Điện Tâm Đồ (ECG)
       </button>
-    </div>
-
-    <!-- LANGUAGE TOGGLE -->
-    <div class="flex items-center space-x-1 bg-slate-100 rounded-lg p-0.5 border border-slate-200">
-      <button id="btnLangVI" onclick="setLanguage('vi')" class="px-2 py-0.5 rounded text-[10px] font-bold transition-all shadow-sm bg-white text-slate-800 border border-slate-200">VN</button>
-      <button id="btnLangEN" onclick="setLanguage('en')" class="px-2 py-0.5 rounded text-[10px] font-bold transition-all text-slate-500">EN</button>
     </div>
 
     <!-- CASE FILTER BAR & NAVIGATION -->
@@ -96,7 +90,7 @@
         <!-- Case vignette -->
         <div class="bg-white border border-slate-200 rounded-lg p-2.5 shadow-sm">
           <div class="flex items-center justify-between border-b border-slate-100 pb-1.5 mb-2">
-            <h2 id="abgCaseHpiHeader" class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider">BỆNH SỬ LÂM SÀNG (ABG HPI)</h2>
+            <h2 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider">BỆNH SỬ LÂM SÀNG (ABG HPI)</h2>
             <span id="abgCaseDemographic" class="text-[10px] font-bold text-violet-600 bg-violet-50 px-2 py-0.5 rounded border border-violet-100">---</span>
           </div>
           <h3 id="abgCaseTitle" class="text-xs font-bold text-slate-800 mb-1.5">---</h3>
@@ -105,7 +99,7 @@
 
         <!-- Vital signs -->
         <div class="bg-white border border-slate-200 rounded-lg p-2.5 shadow-sm">
-          <h2 class="abg-vitals-header-tag text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-2 border-b border-slate-100 pb-1.5">SINH HIỆU LÂM SÀNG</h2>
+          <h2 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-2 border-b border-slate-100 pb-1.5">SINH HIỆU LÂM SÀNG</h2>
           <div id="abgVitalsGrid" class="grid grid-cols-3 gap-2">
             <!-- Rendered dynamically -->
           </div>
@@ -114,7 +108,7 @@
         <!-- ABG Lab Table -->
         <div class="bg-white border border-slate-200 rounded-lg p-2.5 shadow-sm relative flex-grow flex flex-col justify-between min-h-[220px]">
           <div class="flex justify-between items-center mb-2 border-b border-slate-100 pb-1.5">
-            <h2 id="abgLabsHeader" class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider">KẾT QUẢ KHÍ MÁU &amp; ĐIỆN GIẢI</h2>
+            <h2 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider">KẾT QUẢ KHÍ MÁU &amp; ĐIỆN GIẢI</h2>
             <span id="abgLockBadge" class="flex items-center gap-1 text-[9px] font-bold text-amber-600 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">
               <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"></path></svg>
               <span>Bị khóa (Nhập Bước 0)</span>
@@ -123,28 +117,28 @@
           
           <div id="abgLabContent" class="blur-md pointer-events-none transition-all duration-300 grid grid-cols-2 gap-4 flex-grow">
             <div>
-              <p id="abgMainLabsTitle" class="font-bold text-slate-700 text-xs mb-1 border-b border-slate-50 pb-0.5">Khí Máu Động Mạch</p>
+              <p class="font-bold text-slate-700 text-xs mb-1 border-b border-slate-50 pb-0.5">Khí Máu Động Mạch</p>
               <table class="w-full text-xs">
                 <thead>
                   <tr class="text-left text-slate-400 font-bold border-b border-slate-100">
-                    <th class="pb-1 abg-col-index">Chỉ số</th>
-                    <th class="pb-1 text-right abg-col-value">Trị số</th>
-                    <th class="pb-1 text-center abg-col-eval">Đánh giá</th>
-                    <th class="pb-1 text-right abg-col-ref">Khoảng Ref</th>
+                    <th class="pb-1">Chỉ số</th>
+                    <th class="pb-1 text-right">Trị số</th>
+                    <th class="pb-1 text-center">Đánh giá</th>
+                    <th class="pb-1 text-right">Khoảng Ref</th>
                   </tr>
                 </thead>
                 <tbody id="abgLabMainBody" class="divide-y divide-slate-100"></tbody>
               </table>
             </div>
             <div>
-              <p id="abgExtraLabsTitle" class="font-bold text-slate-700 text-xs mb-1 border-b border-slate-50 pb-0.5">Điện Giải &amp; Sinh Hóa</p>
+              <p class="font-bold text-slate-700 text-xs mb-1 border-b border-slate-50 pb-0.5">Điện Giải &amp; Sinh Hóa</p>
               <table class="w-full text-xs">
                 <thead>
                   <tr class="text-left text-slate-400 font-bold border-b border-slate-100">
-                    <th class="pb-1 abg-col-index">Chỉ số</th>
-                    <th class="pb-1 text-right abg-col-value">Trị số</th>
-                    <th class="pb-1 text-center abg-col-eval">Đánh giá</th>
-                    <th class="pb-1 text-right abg-col-ref">Khoảng Ref</th>
+                    <th class="pb-1">Chỉ số</th>
+                    <th class="pb-1 text-right">Trị số</th>
+                    <th class="pb-1 text-center">Đánh giá</th>
+                    <th class="pb-1 text-right">Khoảng Ref</th>
                   </tr>
                 </thead>
                 <tbody id="abgLabExtraBody" class="divide-y divide-slate-100"></tbody>
@@ -193,15 +187,17 @@
             </div>
             <!-- STEP 0: PRE-LAB CLINICAL PREDICTION -->
             <div id="abgStepContainer0" class="step-div">
-              <h3 id="abgStepHeader0" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 0: DỰ ĐOÁN LÂM SÀNG BAN ĐẦU</h3>
-              <p id="abgStepDesc0" class="text-slate-600 mb-3 leading-relaxed text-xs">Dựa vào bệnh sử (HPI) và sinh hiệu của bệnh nhân (không xem khí máu), hãy dự đoán rối loạn kiềm toan nguyên phát chiếm ưu thế:</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 0: DỰ ĐOÁN LÂM SÀNG BAN ĐẦU</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">
+                Dựa vào bệnh sử (HPI) và sinh hiệu của bệnh nhân (không xem khí máu), hãy dự đoán rối loạn kiềm toan nguyên phát chiếm ưu thế:
+              </p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectAbgOption(0, 'resp_acid', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="🫁 Toan Hô Hấp (Respiratory Acidosis) [pCO₂ 🔺 — Thông khí kém]" data-translate-en="🫁 Respiratory Acidosis [pCO₂ 🔺 — Hypoventilation]">🫁 Toan Hô Hấp (Respiratory Acidosis) [pCO₂ 🔺 — Thông khí kém]</span>
+                    <span>🫁 Toan Hô Hấp (Respiratory Acidosis) [pCO₂ 🔺 — Thông khí kém]</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(0, 'meta_acid', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -209,7 +205,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="🔬 Toan Chuyển Hóa (Metabolic Acidosis) [HCO₃⁻ 🔻 — Mất base / Tích acid]" data-translate-en="🔬 Metabolic Acidosis [HCO₃⁻ 🔻 — Loss of base / Accumulation of acid]">🔬 Toan Chuyển Hóa (Metabolic Acidosis) [HCO₃⁻ 🔻 — Mất base / Tích acid]</span>
+                    <span>🔬 Toan Chuyển Hóa (Metabolic Acidosis) [HCO₃⁻ 🔻 — Mất base / Tích acid]</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(0, 'resp_alk', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -217,7 +213,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="💨 Kiềm Hô Hấp (Respiratory Alkalosis) [pCO₂ 🔻 — Thở nhanh / Hyperventilate]" data-translate-en="💨 Respiratory Alkalosis [pCO₂ 🔻 — Hyperventilation]">💨 Kiềm Hô Hấp (Respiratory Alkalosis) [pCO₂ 🔻 — Thở nhanh / Hyperventilate]</span>
+                    <span>💨 Kiềm Hô Hấp (Respiratory Alkalosis) [pCO₂ 🔻 — Thở nhanh / Hyperventilate]</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(0, 'meta_alk', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -225,7 +221,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="⚗️ Kiềm Chuyển Hóa (Metabolic Alkalosis) [HCO₃⁻ 🔺 — Mất acid / Tích base]" data-translate-en="⚗️ Metabolic Alkalosis [HCO₃⁻ 🔺 — Loss of acid / Accumulation of base]">⚗️ Kiềm Chuyển Hóa (Metabolic Alkalosis) [HCO₃⁻ 🔺 — Mất acid / Tích base]</span>
+                    <span>⚗️ Kiềm Chuyển Hóa (Metabolic Alkalosis) [HCO₃⁻ 🔺 — Mất acid / Tích base]</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(0, 'mixed', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -233,27 +229,27 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="⚡ Rối loạn hỗn hợp (Mixed Acid-Base Disorder) [Hai rối loạn nguyên phát cùng lúc]" data-translate-en="⚡ Mixed Acid-Base Disorder [Two primary disorders simultaneously]">⚡ Rối loạn hỗn hợp (Mixed Acid-Base Disorder) [Hai rối loạn nguyên phát cùng lúc]</span>
+                    <span>⚡ Rối loạn hỗn hợp (Mixed Acid-Base Disorder) [Hai rối loạn nguyên phát cùng lúc]</span>
                   </div>
                 </button>
               </div>
               <div id="abgInstantFeedbackBox0" class="hidden mb-3 p-2.5 rounded-lg border text-xs leading-relaxed"></div>
               <div class="mt-2 p-2 bg-slate-50 border border-slate-200 rounded text-[11px] text-slate-500 italic">
-                <span id="abgStepHint0">💡 Gợi ý: Quan sát kỹ tần số thở (RR), SpO₂, bối cảnh lâm sàng (nôn ói, tiêu chảy, tiền sử bệnh nền như COPD, ĐTĐ, suy thận) để định hướng sinh lý bệnh ban đầu trước khi mở khóa số liệu.</span>
+                💡 Gợi ý: Quan sát kỹ tần số thở (RR), SpO₂, bối cảnh lâm sàng (nôn ói, tiêu chảy, tiền sử bệnh nền như COPD, ĐTĐ, suy thận) để định hướng sinh lý bệnh ban đầu trước khi mở khóa số liệu.
               </div>
             </div>
 
             <!-- STEP 1: pH -->
             <div id="abgStepContainer1" class="step-div hidden">
-              <h3 id="abgStepHeader1" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 1: pH MÁU (Phân tích 1/6)</h3>
-              <p id="abgStepDesc1" class="text-slate-600 mb-3 leading-relaxed text-xs">Xác định trạng thái toan/kiềm tổng quát:</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 1: pH MÁU (Phân tích 1/6)</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">Xác định trạng thái toan/kiềm tổng quát:</p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectAbgOption(1, 'acidemia', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="🔴 Toan Máu (pH < 7.35)" data-translate-en="🔴 Acidemia (pH < 7.35)">🔴 Toan Máu (pH &lt; 7.35)</span>
+                    <span>🔴 Toan Máu (pH &lt; 7.35)</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(1, 'normal', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -261,7 +257,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="🟢 Bình Thường (7.35 - 7.45)" data-translate-en="🟢 Normal (7.35 - 7.45)">🟢 Bình Thường (7.35 - 7.45)</span>
+                    <span>🟢 Bình Thường (7.35 - 7.45)</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(1, 'alkalemia', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -269,7 +265,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="🔵 Kiềm Máu (pH > 7.45)" data-translate-en="🔵 Alkalemia (pH > 7.45)">🔵 Kiềm Máu (pH &gt; 7.45)</span>
+                    <span>🔵 Kiềm Máu (pH &gt; 7.45)</span>
                   </div>
                 </button>
               </div>
@@ -278,15 +274,15 @@
 
             <!-- STEP 2: Primary Disorder -->
             <div id="abgStepContainer2" class="step-div hidden">
-              <h3 id="abgStepHeader2" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 2: RỐI LOẠN NGUYÊN PHÁT (Phân tích 2/6)</h3>
-              <p id="abgStepDesc2" class="text-slate-600 mb-3 leading-relaxed text-xs">Xác định rối loạn sinh lý đầu tiên đóng vai trò chủ đạo:</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 2: RỐI LOẠN NGUYÊN PHÁT (Phân tích 2/6)</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">Xác định rối loạn sinh lý đầu tiên đóng vai trò chủ đạo:</p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectAbgOption(2, 'resp_acid', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="🫁 Toan hô hấp (Respiratory Acidosis, pCO₂ > 45)" data-translate-en="🫁 Respiratory Acidosis (pCO₂ > 45)">🫁 Toan hô hấp (Respiratory Acidosis, pCO₂ &gt; 45)</span>
+                    <span>🫁 Toan hô hấp (Respiratory Acidosis, pCO₂ &gt; 45)</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(2, 'meta_acid', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -294,7 +290,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="🔬 Toan chuyển hóa (Metabolic Acidosis, HCO₃⁻ < 22)" data-translate-en="🔬 Metabolic Acidosis (HCO₃⁻ < 22)">🔬 Toan chuyển hóa (Metabolic Acidosis, HCO₃⁻ &lt; 22)</span>
+                    <span>🔬 Toan chuyển hóa (Metabolic Acidosis, HCO₃⁻ &lt; 22)</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(2, 'resp_alk', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -302,7 +298,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="💨 Kiềm hô hấp (Respiratory Alkalosis, pCO₂ < 35)" data-translate-en="💨 Respiratory Alkalosis (pCO₂ < 35)">💨 Kiềm hô hấp (Respiratory Alkalosis, pCO₂ &lt; 35)</span>
+                    <span>💨 Kiềm hô hấp (Respiratory Alkalosis, pCO₂ &lt; 35)</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(2, 'meta_alk', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -310,7 +306,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="⚗️ Kiềm chuyển hóa (Metabolic Alkalosis, HCO₃⁻ > 26)" data-translate-en="⚗️ Metabolic Alkalosis (HCO₃⁻ > 26)">⚗️ Kiềm chuyển hóa (Metabolic Alkalosis, HCO₃⁻ &gt; 26)</span>
+                    <span>⚗️ Kiềm chuyển hóa (Metabolic Alkalosis, HCO₃⁻ &gt; 26)</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(2, 'mixed', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -318,7 +314,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="⚡ Rối loạn hỗn hợp (Mixed Acid-Base)" data-translate-en="⚡ Mixed Acid-Base">⚡ Rối loạn hỗn hợp (Mixed Acid-Base)</span>
+                    <span>⚡ Rối loạn hỗn hợp (Mixed Acid-Base)</span>
                   </div>
                 </button>
               </div>
@@ -327,15 +323,15 @@
 
             <!-- STEP 3: Compensation -->
             <div id="abgStepContainer3" class="step-div hidden">
-              <h3 id="abgStepHeader3" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 3: ĐÁNH GIÁ ĐÁP ỨNG BÙ TRỪ LÝ THUYẾT (Phân tích 3/6)</h3>
-              <p id="abgStepDesc3" class="text-slate-600 mb-3 leading-relaxed text-xs">Tính toán độ bù trừ dự kiến của cơ thể và so sánh với thực tế:</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 3: ĐÁNH GIÁ ĐÁP ỨNG BÙ TRỪ LÝ THUYẾT (Phân tích 3/6)</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">Tính toán độ bù trừ dự kiến của cơ thể và so sánh với thực tế:</p>
               <div class="space-y-1.5 mb-2">
                 <button onclick="selectAbgOption(3, 'uncompensated', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="❌ Chưa kịp bù (Cấp)" data-translate-en="❌ Uncompensated (Acute)">❌ Chưa kịp bù (Cấp)</span>
+                    <span>❌ Chưa kịp bù (Cấp)</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(3, 'partial', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -343,7 +339,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="🔄 Bù một phần" data-translate-en="🔄 Partially compensated">🔄 Bù một phần</span>
+                    <span>🔄 Bù một phần</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(3, 'full', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -351,7 +347,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="✅ Bù hoàn toàn" data-translate-en="✅ Fully compensated">✅ Bù hoàn toàn</span>
+                    <span>✅ Bù hoàn toàn</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(3, 'mixed', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -359,28 +355,28 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="⚡ Hỗn hợp phức tạp" data-translate-en="⚡ Complex mixed">⚡ Hỗn hợp phức tạp</span>
+                    <span>⚡ Hỗn hợp phức tạp</span>
                   </div>
                 </button>
               </div>
               <div class="mb-2">
-                <label id="abgStepScratch3" class="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Nháp tính toán nhanh</label>
-                <input id="abgStepScratchInput3" type="text" placeholder="Nhập số nháp phép tính..." class="w-full p-1 border border-slate-200 rounded text-xs focus:ring-1 focus:ring-violet-500 focus:outline-none mono">
+                <label class="text-[9px] font-bold text-slate-400 uppercase tracking-wider">Nháp tính toán nhanh</label>
+                <input type="text" placeholder="Nhập số nháp phép tính..." class="w-full p-1 border border-slate-200 rounded text-xs focus:ring-1 focus:ring-violet-500 focus:outline-none mono">
               </div>
               <div id="abgGuideBox3" class="mt-1.5 p-2 bg-slate-50 border border-slate-200 rounded text-xs text-slate-650"></div>
             </div>
 
             <!-- STEP 4: Gaps & Hidden Disorders -->
             <div id="abgStepContainer4" class="step-div hidden">
-              <h3 id="abgStepHeader4" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 4: TÍNH ANION GAP HIỆU CHỈNH (Phân tích 4/6)</h3>
-              <p id="abgStepDesc4" class="text-slate-600 mb-3 leading-relaxed text-xs">Tính khoảng trống Anion Gap hiệu chỉnh Albumin:</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 4: TÍNH ANION GAP HIỆU CHỈNH (Phân tích 4/6)</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">Tính khoảng trống Anion Gap hiệu chỉnh Albumin:</p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectAbgOption(4, 'ag_normal', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="🟢 Anion Gap Bình Thường (≤ 12 mEq/L)" data-translate-en="🟢 Normal Anion Gap (≤ 12 mEq/L)">🟢 Anion Gap Bình Thường (≤ 12 mEq/L)</span>
+                    <span>🟢 Anion Gap Bình Thường (≤ 12 mEq/L)</span>
                   </div>
                 </button>
                 <button onclick="selectAbgOption(4, 'ag_elevated', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -388,7 +384,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="🔴 Anion Gap Tăng (> 12 mEq/L)" data-translate-en="🔴 Elevated Anion Gap (> 12 mEq/L)">🔴 Anion Gap Tăng (&gt; 12 mEq/L)</span>
+                    <span>🔴 Anion Gap Tăng (&gt; 12 mEq/L)</span>
                   </div>
                 </button>
               </div>
@@ -397,8 +393,8 @@
 
             <!-- STEP 5: Delta Ratio / Delta-Delta -->
             <div id="abgStepContainer5" class="step-div hidden">
-              <h3 id="abgStepHeader5" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 5: TÍNH TỶ LỆ DELTA RATIO (Phân tích 5/6)</h3>
-              <p id="abgStepDesc5" class="text-slate-600 mb-3 leading-relaxed text-xs">Đánh giá tỷ lệ Delta Ratio để phát hiện rối loạn hỗn hợp ẩn:</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 5: TÍNH TỶ LỆ DELTA RATIO (Phân tích 5/6)</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">Đánh giá tỷ lệ Delta Ratio để phát hiện rối loạn hỗn hợp ẩn:</p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectAbgOption(5, 'delta_na', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
@@ -438,8 +434,8 @@
 
             <!-- STEP 6: Oxygenation -->
             <div id="abgStepContainer6" class="step-div hidden">
-              <h3 id="abgStepHeader6" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 6: ĐÁNH GIÁ OXY MÁU VÀ TRAO ĐỔI KHÍ (Phân tích 6/6)</h3>
-              <p id="abgStepDesc6" class="text-slate-600 mb-3 leading-relaxed text-xs">Đánh giá hiệu quả trao đổi khí và mức độ suy hô hấp cấp (P/F Ratio):</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 6: ĐÁNH GIÁ OXY MÁU VÀ TRAO ĐỔI KHÍ (Phân tích 6/6)</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">Đánh giá hiệu quả trao đổi khí và mức độ suy hô hấp cấp (P/F Ratio):</p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectAbgOption(6, 'oxy_normal', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
@@ -479,24 +475,24 @@
             <!-- ABG EXPERT PANEL -->
             <div id="abgExpertPanel" class="step-div hidden">
               <div class="border-b border-slate-100 pb-2 mb-3">
-                <h3 class="text-xs font-extrabold text-slate-800 uppercase tracking-tight flex items-center gap-1.5"><span id="abgExpertHeader">🧠 PHÂN TÍCH CHUYÊN GIA (EXPERT ANALYSIS)</span></h3>
+                <h3 class="text-xs font-extrabold text-slate-800 uppercase tracking-tight flex items-center gap-1.5">🧠 PHÂN TÍCH CHUYÊN GIA (EXPERT ANALYSIS)</h3>
               </div>
               <div id="abgScoreCard" class="mb-3 rounded-lg p-2.5 border text-center transition-colors">
-                <h4 id="abgScoreLabel" class="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-1">KẾT QUẢ ĐÁNH GIÁ</h4>
+                <h4 class="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-1">KẾT QUẢ ĐÁNH GIÁ</h4>
                 <div id="abgScoreDisplay" class="text-xl font-black tracking-tight text-slate-800">0 / 6 điểm</div>
                 <p id="abgScoreCommentary" class="text-[10px] font-semibold mt-1">---</p>
               </div>
               <div class="bg-slate-50 border border-slate-200 rounded-lg p-2.5 mb-3">
-                <h4 id="abgMechanismLabel" class="text-[10px] font-extrabold text-slate-700 uppercase tracking-wider mb-1.5">ĐỐI CHIẾU CƠ CHẾ</h4>
+                <h4 class="text-[10px] font-extrabold text-slate-700 uppercase tracking-wider mb-1.5">ĐỐI CHIẾU CƠ CHẾ</h4>
                 <div id="abgBreakdownContainer" class="space-y-1.5 text-xs text-slate-600"></div>
               </div>
               <div class="space-y-2">
                 <div>
-                  <h4 id="abgDiagnosisLabel" class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-0.5">CHẨN ĐOÁN XÁC ĐỊNH</h4>
+                  <h4 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-0.5">CHẨN ĐOÁN XÁC ĐỊNH</h4>
                   <div id="abgExpertDiagnosis" class="bg-violet-50 border border-violet-100 text-violet-900 rounded p-2 font-semibold text-xs leading-relaxed"></div>
                 </div>
                 <div>
-                  <h4 id="abgManagementLabel" class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-0.5">XỬ TRÍ CẤP CỨU</h4>
+                  <h4 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-0.5">XỬ TRÍ CẤP CỨU</h4>
                   <div id="abgExpertManagement" class="space-y-0.5 text-xs text-slate-600"></div>
                 </div>
               </div>
@@ -523,7 +519,7 @@
         <!-- Case vignette -->
         <div class="bg-white border border-slate-200 rounded-lg p-2.5 shadow-sm">
           <div class="flex items-center justify-between border-b border-slate-100 pb-1.5 mb-2">
-            <h2 id="ecgCaseHpiHeader" class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider">BỆNH SỬ LÂM SÀNG (ECG HPI)</h2>
+            <h2 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider">BỆNH SỬ LÂM SÀNG (ECG HPI)</h2>
             <span id="ecgCaseDemographic" class="text-[10px] font-bold text-violet-600 bg-violet-50 px-2 py-0.5 rounded border border-violet-100">---</span>
           </div>
           <h3 id="ecgCaseTitle" class="text-xs font-bold text-slate-800 mb-1.5">---</h3>
@@ -532,7 +528,7 @@
 
         <!-- Vital signs -->
         <div class="bg-white border border-slate-200 rounded-lg p-2.5 shadow-sm">
-          <h2 class="abg-vitals-header-tag text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-2 border-b border-slate-100 pb-1.5">SINH HIỆU LÂM SÀNG</h2>
+          <h2 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-2 border-b border-slate-100 pb-1.5">SINH HIỆU LÂM SÀNG</h2>
           <div id="ecgVitalsGrid" class="grid grid-cols-3 gap-2">
             <!-- Rendered dynamically -->
           </div>
@@ -540,7 +536,7 @@
 
         <!-- ECG Strip Description / Metrics Card -->
         <div class="bg-white border border-slate-200 rounded-lg p-2.5 shadow-sm flex-grow flex flex-col justify-between">
-          <h2 id="ecgCanvasHeader" class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-2 border-b border-slate-100 pb-1.5">MÔ PHỎNG &amp; MÔ TẢ ĐIỆN TÂM ĐỒ (ECG STRIP &amp; METRICS)</h2>
+          <h2 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-2 border-b border-slate-100 pb-1.5">MÔ PHỎNG &amp; MÔ TẢ ĐIỆN TÂM ĐỒ (ECG STRIP &amp; METRICS)</h2>
           <div class="space-y-2 flex-grow flex flex-col">
             <!-- Dynamic Oscilloscope -->
             <canvas id="ecgCanvas" class="w-full h-24 bg-slate-950 rounded border border-slate-800 shadow-inner block"></canvas>
@@ -591,15 +587,15 @@
             <!-- ECG Step Containers -->
             <!-- STEP 1: Rate -->
             <div id="ecgStepContainer1" class="step-div">
-              <h3 id="ecgStepHeader1" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 1: Tần số thất (Rate)</h3>
-              <p id="ecgStepDesc1" class="text-slate-600 mb-3 leading-relaxed text-xs">Đánh giá tần số co bóp của tâm thất (Regular vs Irregular):</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 1: Tần số thất (Rate)</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">Đánh giá tần số co bóp của tâm thất (Regular vs Irregular):</p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectEcgOption(1, 'slow_42', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Chậm đều, ~42 lần/phút (Bradycardia)" data-translate-en="Regular bradycardia, ~42 bpm">Chậm đều, ~42 lần/phút (Bradycardia)</span>
+                    <span>Chậm đều, ~42 lần/phút (Bradycardia)</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(1, 'regular_78', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -607,7 +603,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Đều, ~78 lần/phút (Normal Rate)" data-translate-en="Regular, ~78 bpm">Đều, ~78 lần/phút (Normal Rate)</span>
+                    <span>Đều, ~78 lần/phút (Normal Rate)</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(1, 'regular_82', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -615,7 +611,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Đều, ~82 lần/phút (Normal Rate)" data-translate-en="Regular, ~82 bpm">Đều, ~82 lần/phút (Normal Rate)</span>
+                    <span>Đều, ~82 lần/phút (Normal Rate)</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(1, 'regular_96', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -623,7 +619,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Đều, ~96 lần/phút (Normal Rate)" data-translate-en="Regular, ~96 bpm">Đều, ~96 lần/phút (Normal Rate)</span>
+                    <span>Đều, ~96 lần/phút (Normal Rate)</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(1, 'paced_72', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -631,7 +627,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Tạo nhịp máy, ~72 lần/phút (Paced Rate)" data-translate-en="Paced rhythm, ~72 bpm">Tạo nhịp máy, ~72 lần/phút (Paced Rate)</span>
+                    <span>Tạo nhịp máy, ~72 lần/phút (Paced Rate)</span>
                   </div>
                 </button>
               </div>
@@ -640,15 +636,15 @@
 
             <!-- STEP 2: Rhythm -->
             <div id="ecgStepContainer2" class="step-div hidden">
-              <h3 id="ecgStepHeader2" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 2: Nhịp tim (Rhythm)</h3>
-              <p id="ecgStepDesc2" class="text-slate-600 mb-3 leading-relaxed text-xs">Phân tích nhịp cơ bản và loạn nhịp (Sinus Rhythm vs Arrhythmia):</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 2: Nhịp tim (Rhythm)</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">Phân tích nhịp cơ bản và loạn nhịp (Sinus Rhythm vs Arrhythmia):</p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectEcgOption(2, 'sinus', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Nhịp Xoang (Sinus Rhythm)" data-translate-en="Sinus Rhythm">Nhịp Xoang (Sinus Rhythm)</span>
+                    <span>Nhịp Xoang (Sinus Rhythm)</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(2, 'sinus_wpw', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -656,7 +652,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Nhịp xoang kèm kích thích sớm (Sinus with Pre-excitation)" data-translate-en="Sinus with Pre-excitation (WPW)">Nhịp xoang kèm kích thích sớm (Sinus with Pre-excitation)</span>
+                    <span>Nhịp xoang kèm kích thích sớm (Sinus with Pre-excitation)</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(2, 'av_block_mobitz2', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -664,7 +660,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Block nhĩ thất độ II Mobitz Type II" data-translate-en="Second-degree AV block Mobitz II">Block nhĩ thất độ II Mobitz Type II</span>
+                    <span>Block nhĩ thất độ II Mobitz Type II</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(2, 'pacemaker_undersensing', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -672,7 +668,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Tạo nhịp DDD lỗi mất cảm nhận thất (Undersensing)" data-translate-en="Paced DDD with ventricular undersensing">Tạo nhịp DDD lỗi mất cảm nhận thất (Undersensing)</span>
+                    <span>Tạo nhịp DDD lỗi mất cảm nhận thất (Undersensing)</span>
                   </div>
                 </button>
               </div>
@@ -681,15 +677,15 @@
 
             <!-- STEP 3: Axis -->
             <div id="ecgStepContainer3" class="step-div hidden">
-              <h3 id="ecgStepHeader3" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 3: Trục điện tim (Axis)</h3>
-              <p id="ecgStepDesc3" class="text-slate-600 mb-3 leading-relaxed text-xs">Xác định trục điện học bằng Lead I và aVF (Normal, Left, Right, Extreme):</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 3: Trục điện tim (Axis)</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">Xác định trục điện học bằng Lead I và aVF (Normal, Left, Right, Extreme):</p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectEcgOption(3, 'normal', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Trục trung gian (Normal Axis) [Lead I (+), aVF (+)]" data-translate-en="Normal Axis [Lead I (+), aVF (+)]">Trục trung gian (Normal Axis) [Lead I (+), aVF (+)]</span>
+                    <span>Trục trung gian (Normal Axis) [Lead I (+), aVF (+)]</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(3, 'left', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -697,7 +693,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Trục lệch trái (Left Axis Deviation) [Lead I (+), aVF (-)]" data-translate-en="Left Axis Deviation [Lead I (+), aVF (-)]">Trục lệch trái (Left Axis Deviation) [Lead I (+), aVF (-)]</span>
+                    <span>Trục lệch trái (Left Axis Deviation) [Lead I (+), aVF (-)]</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(3, 'right', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -705,7 +701,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Trục lệch phải (Right Axis Deviation) [Lead I (-), aVF (+)]" data-translate-en="Right Axis Deviation [Lead I (-), aVF (+)]">Trục lệch phải (Right Axis Deviation) [Lead I (-), aVF (+)]</span>
+                    <span>Trục lệch phải (Right Axis Deviation) [Lead I (-), aVF (+)]</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(3, 'extreme', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -713,7 +709,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Trục vô định (Extreme Deviation) [Lead I (-), aVF (-)]" data-translate-en="Extreme Deviation [Lead I (-), aVF (-)]">Trục vô định (Extreme Deviation) [Lead I (-), aVF (-)]</span>
+                    <span>Trục vô định (Extreme Deviation) [Lead I (-), aVF (-)]</span>
                   </div>
                 </button>
               </div>
@@ -722,15 +718,15 @@
 
             <!-- STEP 4: Intervals -->
             <div id="ecgStepContainer4" class="step-div hidden">
-              <h3 id="ecgStepHeader4" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 4: Các khoảng đo (Intervals)</h3>
-              <p id="ecgStepDesc4" class="text-slate-600 mb-3 leading-relaxed text-xs">Đánh giá các khoảng PR và QTc (PR interval / QTc):</p>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 4: Các khoảng đo (Intervals)</h3>
+              <p class="text-slate-600 mb-3 leading-relaxed text-xs">Đánh giá các khoảng PR và QTc (PR interval / QTc):</p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectEcgOption(4, 'normal', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
                   <div class="flex items-center gap-2">
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="Các khoảng đo bình thường (PR 120-200ms, QRS < 120ms, QTc < 450ms)" data-translate-en="Normal intervals (PR 120-200ms, QRS < 120ms, QTc < 450ms)">Các khoảng đo bình thường (PR 120-200ms, QRS &lt; 120ms, QTc &lt; 450ms)</span>
+                    <span>Các khoảng đo bình thường (PR 120-200ms, QRS &lt; 120ms, QTc &lt; 450ms)</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(4, 'qrs_wide', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -738,7 +734,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="QRS rộng (> 120ms) và PR cố định (dạng LBBB)" data-translate-en="Wide QRS (> 120ms) and constant PR (LBBB pattern)">QRS rộng (&gt; 120ms) và PR cố định (dạng LBBB)</span>
+                    <span>QRS rộng (&gt; 120ms) và PR cố định (dạng LBBB)</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(4, 'pr_short_delta', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -746,7 +742,7 @@
                     <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                       <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                     </div>
-                    <span data-translate-vi="PR ngắn (< 120ms) và có sóng Delta" data-translate-en="Short PR (< 120ms) and Delta wave present (WPW)">PR ngắn (&lt; 120ms) và có sóng Delta</span>
+                    <span>PR ngắn (&lt; 120ms) và có sóng Delta</span>
                   </div>
                 </button>
                 <button onclick="selectEcgOption(4, 'pacemaker_spikes', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -763,7 +759,7 @@
 
             <!-- STEP 5: Hypertrophy -->
             <div id="ecgStepContainer5" class="step-div hidden">
-              <h3 id="ecgStepHeader5" class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 5: Phì đại buồng tim (Hypertrophy)</h3>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1">Bước 5: Phì đại buồng tim (Hypertrophy)</h3>
               <p class="text-slate-600 mb-3 leading-relaxed text-xs">Áp dụng Sokolow-Lyon hoặc các tiêu chuẩn điện thế cho LVH/RVH:</p>
               <div class="space-y-1.5 mb-3">
                 <button onclick="selectEcgOption(5, 'none', this)" class="option-btn border border-slate-200 rounded p-1.5 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -854,20 +850,20 @@
                 <p id="ecgScoreCommentary" class="text-[10px] font-semibold mt-1">---</p>
               </div>
               <div class="bg-slate-50 border border-slate-200 rounded-lg p-2.5 mb-3">
-                <h4 id="ecgMechanismLabel" class="text-[10px] font-extrabold text-slate-700 uppercase tracking-wider mb-1.5">ĐỐI CHIẾU CƠ CHẾ ECG</h4>
+                <h4 class="text-[10px] font-extrabold text-slate-700 uppercase tracking-wider mb-1.5">ĐỐI CHIẾU CƠ CHẾ ECG</h4>
                 <div id="ecgBreakdownContainer" class="space-y-1.5 text-xs text-slate-600"></div>
               </div>
               <div class="space-y-2">
                 <div>
-                  <h4 id="ecgDiagnosisLabel" class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-0.5">CHẨN ĐOÁN XÁC ĐỊNH ECG</h4>
+                  <h4 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-0.5">CHẨN ĐOÁN XÁC ĐỊNH ECG</h4>
                   <div id="ecgExpertDiagnosis" class="bg-violet-50 border border-violet-100 text-violet-900 rounded p-2 font-semibold text-xs leading-relaxed"></div>
                 </div>
                 <div id="ecgTerritoryContainer">
-                  <h4 id="ecgTerritoryLabel" class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-0.5">VÙNG TỔN THƯƠNG PHÂN PHỐI</h4>
+                  <h4 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-0.5">VÙNG TỔN THƯƠNG PHÂN PHỐI</h4>
                   <div id="ecgExpertTerritory" class="bg-amber-50 border border-amber-100 text-amber-900 rounded p-2 font-semibold text-xs leading-relaxed"></div>
                 </div>
                 <div>
-                  <h4 id="ecgManagementLabel" class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-0.5">PHÁC ĐỒ XỬ TRÍ CẤP CỨU</h4>
+                  <h4 class="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider mb-0.5">PHÁC ĐỒ XỬ TRÍ CẤP CỨU</h4>
                   <div id="ecgExpertManagement" class="space-y-0.5 text-xs text-slate-600"></div>
                 </div>
               </div>
@@ -893,554 +889,6 @@
     <span>© 2026 Emergency Care Laboratory Suite</span>
   </footer>
 
-  <script>
-    // ==========================================
-    // 0. MULTILINGUAL TRANSLATION ENGINE (VN/EN)
-    // ==========================================
-    var currentLang = 'vi';
-
-    const TRANSLATIONS = {
-      vi: {
-        appTitle: "ABG Master Pro",
-        appSubtitle: "ABG & ECG Practice Workbench",
-        tabABG: "🎯 Khí Máu Động Mạch",
-        tabECG: "🫀 Điện Tâm Đồ (ECG)",
-        filterAll: "Tất cả (35)",
-        filterResp: "Hô hấp",
-        filterMetHigh: "Toan AG Tăng",
-        filterMetNormal: "Toan AG Thường",
-        filterTraps: "Bẫy Lâm Sàng",
-        navPrev: "← Trước",
-        navNext: "Tiếp →",
-        caseSelectLabel: "Chọn ca lâm sàng:",
-        btnBack: "Trở lại",
-        btnNext: "Tiếp theo",
-        btnSubmit: "Chấm điểm",
-        confirmNext: "Xác nhận & Tiếp tục",
-        completeAnalysis: "Hoàn thành phân tích",
-        nextCase: "Luyện tập ca tiếp theo →",
-        restart: "Làm lại",
-        scoreLabel: "KẾT QUẢ ĐÁNH GIÁ",
-        scorePts: "điểm",
-        mechanismLabel: "ĐỐI CHIẾU CƠ CHẾ",
-        diagnosisLabel: "CHẨN ĐOÁN XÁC ĐỊNH",
-        managementLabel: "PHÁC ĐỒ XỬ TRÍ CẤP CỨU",
-        territoryLabel: "VÙNG TỔN THƯƠNG PHÂN PHỐI",
-        abgHpiHeader: "BỆNH SỬ LÂM SÀNG (ABG HPI)",
-        ecgHpiHeader: "BỆNH SỬ LÂM SÀNG (ECG HPI)",
-        vitalsHeader: "SINH HIỆU LÂM SÀNG",
-        labsHeader: "KẾT QUẢ KHÍ MÁU &amp; ĐIỆN GIẢI",
-        ecgCanvasHeader: "MÔ PHỎNG &amp; MÔ TẢ ĐIỆN TÂM ĐỒ (ECG STRIP &amp; METRICS)",
-        abgCalcGuideHeader: "🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG",
-        step: "Bước",
-        
-        step0_title: "Bước 0: DỰ ĐOÁN LÂM SÀNG BAN ĐẦU",
-        step0_desc: "Dựa vào bệnh sử (HPI) và sinh hiệu của bệnh nhân (không xem khí máu), hãy dự đoán rối loạn kiềm toan nguyên phát chiếm ưu thế:",
-        step1_title: "Bước 1: pH MÁU (Phân tích 1/6)",
-        step1_desc: "Xác định trạng thái toan/kiềm tổng quát:",
-        step2_title: "Bước 2: RỐI LOẠN NGUYÊN PHÁT (Phân tích 2/6)",
-        step2_desc: "Xác định rối loạn sinh lý đầu tiên đóng vai trò chủ đạo:",
-        step3_title: "Bước 3: ĐÁNH GIÁ ĐÁP ỨNG BÙ TRỪ LÝ THUYẾT (Phân tích 3/6)",
-        step3_desc: "Tính toán độ bù trừ dự kiến của cơ thể và so sánh với thực tế:",
-        step4_title: "Bước 4: TÍNH ANION GAP HIỆU CHỈNH (Phân tích 4/6)",
-        step4_desc: "Tính khoảng trống Anion Gap hiệu chỉnh Albumin:",
-        step5_title: "Bước 5: TÍNH TỶ LỆ DELTA RATIO (Phân tích 5/6)",
-        step5_desc: "Đánh giá tỷ lệ Delta Ratio để phát hiện rối loạn hỗn hợp ẩn:",
-        step6_title: "Bước 6: ĐÁNH GIÁ OXY MÁU VÀ TRAO ĐỔI KHÍ (Phân tích 6/6)",
-        step6_desc: "Đánh giá hiệu quả trao đổi khí và mức độ suy hô hấp cấp (P/F Ratio):",
-        step0_hint: "💡 Gợi ý: Quan sát kỹ tần số thở (RR), SpO₂, bối cảnh lâm sàng (nôn ói, tiêu chảy, tiền sử bệnh nền như COPD, ĐTĐ, suy thận) để định hướng sinh lý bệnh ban đầu trước khi mở khóa số liệu.",
-        step3_scratch: "Nháp tính toán nhanh",
-        step3_scratch_placeholder: "Nhập số nháp phép tính...",
-        
-        // ECG Steps
-        ecg_step1_title: "Bước 1: Tần số thất (Rate)",
-        ecg_step1_desc: "Đánh giá tần số co bóp của tâm thất (Regular vs Irregular):",
-        ecg_step2_title: "Bước 2: Nhịp tim (Rhythm)",
-        ecg_step2_desc: "Phân tích nhịp cơ bản và loạn nhịp (Sinus Rhythm vs Arrhythmia):",
-        ecg_step3_title: "Bước 3: Trục điện tim (Axis)",
-        ecg_step3_desc: "Xác định trục điện học bằng Lead I và aVF (Normal, Left, Right, Extreme):",
-        ecg_step4_title: "Bước 4: Các khoảng đo (Intervals)",
-        ecg_step4_desc: "Đánh giá các khoảng PR và QTc (PR interval / QTc):",
-        ecg_step5_title: "Bước 5: Phì đại buồng tim (Hypertrophy)",
-        ecg_step5_desc: "Đánh giá phì đại tâm nhĩ hoặc tâm thất (Sokolow-Lyon index):",
-        ecg_step6_title: "Bước 6: Thiếu máu &amp; Tổn thương (Ischemia)",
-        ecg_step6_desc: "Tìm dấu hiệu ST chênh lên, chênh xuống hoặc sóng T âm (ST-T changes):"
-      },
-      en: {
-        appTitle: "ABG Master Pro",
-        appSubtitle: "ABG & ECG Practice Workbench",
-        tabABG: "🎯 Arterial Blood Gas (ABG)",
-        tabECG: "🫀 Electrocardiogram (ECG)",
-        filterAll: "All (35)",
-        filterResp: "Resp",
-        filterMetHigh: "Met High AG",
-        filterMetNormal: "Met Normal AG",
-        filterTraps: "Traps",
-        navPrev: "← Prev",
-        navNext: "Next →",
-        caseSelectLabel: "Select Clinical Case:",
-        btnBack: "Back",
-        btnNext: "Next",
-        btnSubmit: "Submit",
-        confirmNext: "Confirm & Continue",
-        completeAnalysis: "Complete Analysis",
-        nextCase: "Next Case →",
-        restart: "Restart",
-        scoreLabel: "EVALUATION RESULTS",
-        scorePts: "pts",
-        mechanismLabel: "PHYSIOLOGICAL MECHANISM",
-        diagnosisLabel: "DEFINITIVE DIAGNOSIS",
-        managementLabel: "EMERGENCY PROTOCOL",
-        territoryLabel: "INFARCT TERRITORY",
-        abgHpiHeader: "CLINICAL HISTORY (ABG HPI)",
-        ecgHpiHeader: "CLINICAL HISTORY (ECG HPI)",
-        vitalsHeader: "BEDSIDE VITAL SIGNS",
-        labsHeader: "BLOOD LABORATORY RESULTS",
-        ecgCanvasHeader: "ECG STRIP &amp; METRICS SIMULATION",
-        abgCalcGuideHeader: "🔬 BEDSIDE CALCULATION GUIDE",
-        step: "Step",
-        
-        step0_title: "Step 0: PRELIMINARY CLINICAL PREDICTION",
-        step0_desc: "Based on the clinical history and vitals (without checking ABG), predict the primary acid-base disorder:",
-        step1_title: "Step 1: BLOOD pH (Analysis 1/6)",
-        step1_desc: "Identify the general acid-base status (Acidemia / Normal / Alkalemia):",
-        step2_title: "Step 2: PRIMARY DISORDER (Analysis 2/6)",
-        step2_desc: "Determine the primary physiological disorder playing the leading role:",
-        step3_title: "Step 3: THEORETICAL COMPENSATION EVALUATION (Analysis 3/6)",
-        step3_desc: "Calculate the expected respiratory or metabolic compensation and compare with actual labs:",
-        step4_title: "Step 4: CORRECTED ANION GAP CALCULATION (Analysis 4/6)",
-        step4_desc: "Calculate the Anion Gap corrected for Albumin level:",
-        step5_title: "Step 5: DELTA RATIO EVALUATION (Analysis 5/6)",
-        step5_desc: "Evaluate the Delta Ratio to detect hidden mixed disorders:",
-        step6_title: "Step 6: OXYGENATION &amp; GAS EXCHANGE (Analysis 6/6)",
-        step6_desc: "Evaluate gas exchange efficiency and grade acute respiratory failure (P/F Ratio):",
-        step0_hint: "💡 Hint: Closely observe the respiratory rate (RR), SpO₂, clinical context (vomiting, diarrhea, history of COPD, diabetes, renal failure) to guide your initial assessment before unlocking values.",
-        step3_scratch: "Quick calculation scratchpad",
-        step3_scratch_placeholder: "Enter calculation numbers...",
-        
-        // ECG Steps
-        ecg_step1_title: "Step 1: Ventricular Rate",
-        ecg_step1_desc: "Evaluate ventricular contraction frequency (Regular vs Irregular):",
-        ecg_step2_title: "Step 2: Heart Rhythm",
-        ecg_step2_desc: "Analyze basic rhythm and arrhythmias (Sinus Rhythm vs Arrhythmia):",
-        ecg_step3_title: "Step 3: ECG Axis",
-        ecg_step3_desc: "Determine the electrical axis using Lead I and aVF (Normal, Left, Right, Extreme):",
-        ecg_step4_title: "Step 4: Intervals Measurement",
-        ecg_step4_desc: "Evaluate PR and QTc intervals (PR interval / QTc):",
-        ecg_step5_title: "Step 5: Chamber Hypertrophy",
-        ecg_step5_desc: "Assess atrial or ventricular hypertrophy (Sokolow-Lyon index):",
-        ecg_step6_title: "Step 6: Injury &amp; Ischemia",
-        ecg_step6_desc: "Search for ST-elevation, depression, or T-wave inversion (ST-T changes):"
-      }
-    };
-
-    function translateText(text) {
-      if (!text) return "";
-      let t = text;
-      const mappings = [
-        ["Toan ceton do đái tháo đường", "Diabetic Ketoacidosis (DKA)"],
-        ["Đợt cấp COPD (COPD Exacerbation)", "Acute Exacerbation of COPD"],
-        ["Đợt cấp COPD", "Acute Exacerbation of COPD"],
-        ["Bẫy Lẫn Máu Tĩnh Mạch (Venous Sampling Artifact)", "Venous Sampling Artifact Trap"],
-        ["Bẫy Lẫn Máu Tĩnh Mạch", "Venous Sampling Artifact"],
-        ["Bẫy Bong Bóng Khí Trong Xi-lanh (Air Bubble Artifact)", "Air Bubble Contamination Trap"],
-        ["Bẫy Bong Bóng Khí Trong Xi-lanh", "Air Bubble Contamination"],
-        ["Bẫy Toan Ceton Do Rượu + Nôn Ói (Alcoholic Ketoacidosis - Hidden Triple Disorder)", "Alcoholic Ketoacidosis + Vomiting (Hidden Triple Disorder)"],
-        ["Bẫy Giảm Albumin Máu Che Giấu Anion Gap (Hypoalbuminemia AG Mask)", "Hypoalbuminemia Masked Anion Gap"],
-        ["Bẫy Kiềm Chuyển Hóa Do Lợi Tiểu Phản Ứng Nghịch Lý Clor Đồ Niệu", "Diuretic-Induced Metabolic Alkalosis & Urinary Chloride Paradox"],
-        ["Toan hô hấp cấp trên nền mạn (bù trừ một phần)", "Acute-on-chronic respiratory acidosis (partially compensated)"],
-        ["Toan hô hấp cấp trên nền mạn", "Acute-on-chronic respiratory acidosis"],
-        ["suy hô hấp cấp giảm oxy máu nặng (Type 2 Respiratory Failure)", "severe acute hypoxemic type 2 respiratory failure"],
-        ["suy hô hấp cấp giảm oxy máu nặng", "severe acute hypoxemic respiratory failure"],
-        ["suy hô hấp cấp giảm oxy máu", "acute hypoxemic respiratory failure"],
-        ["Anion Gap bình thường", "normal Anion Gap"],
-        ["Toan chuyển hóa tăng Anion Gap (HAGMA) nặng", "severe High Anion Gap Metabolic Acidosis (HAGMA)"],
-        ["Toan chuyển hóa tăng Anion Gap (HAGMA)", "High Anion Gap Metabolic Acidosis (HAGMA)"],
-        ["Toan chuyển hóa tăng Anion Gap", "High Anion Gap Metabolic Acidosis (HAGMA)"],
-        ["bù trừ hô hấp phù hợp (bù trừ một phần)", "appropriate respiratory compensation (partially compensated)"],
-        ["bù trừ hô hấp phù hợp", "appropriate respiratory compensation"],
-        ["Tăng kali máu phản ứng", "reactive hyperkalemia"],
-        ["Toan chuyển hóa Anion Gap bình thường (NAGMA)", "Normal Anion Gap Metabolic Acidosis (NAGMA)"],
-        ["Toan chuyển hóa Anion Gap bình thường", "Normal Anion Gap Metabolic Acidosis (NAGMA)"],
-        ["mất Bicarbonate qua đường tiêu hóa", "gastrointestinal bicarbonate loss"],
-        ["tiêu chảy cấp", "acute diarrhea"],
-        ["tăng Clo máu", "hyperchloremia"],
-        ["Giảm Kali máu kèm theo", "concomitant hypokalemia"],
-        ["Toan hô hấp cấp tính mất bù", "acute decompensated respiratory acidosis"],
-        ["Toan hô hấp cấp tính", "acute respiratory acidosis"],
-        ["Toan hô hấp mạn tính", "chronic respiratory acidosis"],
-        ["Kiềm hô hấp cấp tính", "acute respiratory alkalosis"],
-        ["Kiềm hô hấp mạn tính", "chronic respiratory alkalosis"],
-        ["Kiềm chuyển hóa", "metabolic alkalosis"],
-        ["Toan chuyển hóa", "metabolic acidosis"],
-        ["Kiềm hô hấp", "respiratory alkalosis"],
-        ["Toan hô hấp", "respiratory acidosis"],
-        ["Rối loạn kiềm toan hỗn hợp", "mixed acid-base disorder"],
-        ["suy thận mạn giai đoạn cuối", "end-stage renal disease (ESRD)"],
-        ["suy thận mạn", "chronic kidney disease (CKD)"],
-        ["suy thận cấp trước thận", "prerenal acute kidney injury (AKI)"],
-        ["suy thận cấp", "acute kidney injury (AKI)"],
-        ["Tăng Kali máu nặng đe dọa tính mạng", "life-threatening severe hyperkalemia"],
-        ["nhiễm toan lactic", "lactic acidosis"],
-        ["nhiễm ceton do đái tháo đường", "diabetic ketoacidosis (DKA)"],
-        ["nhiễm ceton do rượu", "alcoholic ketoacidosis (AKA)"],
-        ["ngộ độc salicylate", "salicylate toxicity"],
-        ["ngộ độc methanol", "methanol poisoning"],
-        ["ngộ độc ethylene glycol", "ethylene glycol poisoning"],
-        ["nhiễm khuẩn huyết", "sepsis"],
-        ["sốc nhiễm khuẩn", "septic shock"],
-        ["nhồi máu cơ tim cấp", "acute myocardial infarction (AMI)"],
-        ["viêm phúc mạc tự phát do vi khuẩn", "spontaneous bacterial peritonitis (SBP)"],
-        ["giảm albumin máu nặng", "severe hypoalbuminemia"],
-        ["xơ gan", "liver cirrhosis"],
-        ["suy tim", "heart failure"],
-        ["lợi tiểu quai", "loop diuretics"],
-        ["giảm thể tích tuần hoàn", "volume depletion"],
-        ["phù phổi cấp", "acute pulmonary edema"],
-        ["đợt cấp", "acute exacerbation"],
-        ["Bệnh nhân nam", "Male patient"],
-        ["Bệnh nhân nữ", "Female patient"],
-        ["Bệnh nhân", "The patient"],
-        ["bệnh nhân", "the patient"],
-        ["nam", "male"],
-        ["nữ", "female"],
-        ["tuổi", "years old"],
-        ["tiền sử", "history of"],
-        ["nhập viện vì", "admitted for"],
-        ["khó thở", "dyspnea"],
-        ["nôn mửa nhiều", "severe vomiting"],
-        ["đau bụng", "abdominal pain"],
-        ["lờ đờ", "lethargy"],
-        ["hơi thở có mùi trái cây chín", "fruity odor of breath"],
-        ["da niêm mạc khô", "dry mucous membranes"],
-        ["thở nhanh sâu kiểu Kussmaul", "Kussmaul breathing (rapid and deep)"],
-        ["co kéo cơ hô hấp phụ", "use of accessory muscles"],
-        ["rì rào phế nang giảm", "decreased breath sounds"],
-        ["hai phế trường", "bilateral lung fields"],
-        ["Khám thấy", "On examination,"],
-        ["mất nước", "dehydration"],
-        ["yếu cơ", "muscle weakness"],
-        ["tiêu chảy", "diarrhea"],
-        ["nôn ói", "vomiting"],
-        ["nghiện rượu", "alcoholism"],
-        ["mất acid", "acid loss"],
-        ["tăng thông khí", "hyperventilation"],
-        ["co thắt phế quản", "bronchospasm"],
-        ["đau ngực dữ dội", "severe chest pain"],
-        ["sau xương ức", "substernal"],
-        ["lan lên vai trái", "radiating to the left shoulder"],
-        ["vã mồ hôi", "diaphoresis"],
-        ["hút thuốc lá", "smoking"],
-        ["tăng huyết áp", "hypertension"],
-        ["rối loạn lipid máu", "dyslipidemia"],
-        ["đái tháo đường", "diabetes mellitus"],
-        ["chóng mặt", "dizziness"],
-        ["cảm giác sắp ngất", "presyncope"],
-        ["hồi hộp đánh trống ngực", "palpitations"],
-        ["cơn ngất", "syncope"],
-        ["mệt mỏi", "fatigue"],
-        ["khám lâm sàng", "clinical examination"],
-        ["phổi", "lungs"],
-        ["tim", "heart"],
-        ["thận", "kidneys"],
-        ["não", "brain"],
-        ["nồng độ", "concentration"],
-        ["chỉ số", "indices"],
-        ["chẩn đoán", "diagnosis"],
-        ["Chẩn đoán", "Diagnosis"],
-        ["xử trí", "management"],
-        ["Xử trí", "Management"],
-        ["điều trị", "treatment"],
-        ["truyền tĩnh mạch", "intravenous infusion"],
-        ["truyền", "infusion"],
-        ["bù dịch", "fluid resuscitation"],
-        ["theo dõi sát", "closely monitor"],
-        ["cân nhắc", "consider"],
-        ["chỉ định", "indicate"],
-        ["Thông khí nhân tạo không xâm lấn", "Non-invasive positive pressure ventilation (NIPPV)"],
-        ["kháng sinh phổ rộng", "broad-spectrum antibiotics"],
-        ["thuốc giãn phế quản", "bronchodilators"],
-        ["lợi tiểu", "diuretics"],
-        ["tác dụng phụ", "side effects"],
-        ["chống chỉ định", "contraindications"],
-        ["làm lại", "restart"],
-        ["Làm lại", "Restart"],
-        ["Xác nhận & Tiếp tục", "Confirm & Continue"],
-        ["Trở lại", "Back"],
-        ["Tiếp theo", "Next"],
-        ["Chấm điểm", "Submit"],
-        ["Hoàn thành phân tích", "Complete Analysis"],
-        ["Luyện tập ca tiếp theo", "Next Case"],
-        ["Trước", "Prev"],
-        ["Tiếp", "Next"],
-        ["Chậm đều", "Regular bradycardia"],
-        ["Đều", "Regular"],
-        ["Tạo nhịp máy", "Paced rhythm"],
-        ["lần/phút", "bpm"],
-        ["Nhịp Xoang", "Sinus Rhythm"],
-        ["Nhịp xoang", "Sinus rhythm"],
-        ["kèm kích thích sớm", "with pre-excitation"],
-        ["Block nhĩ thất", "AV block"],
-        ["độ II", "second degree"],
-        ["Tạo nhịp", "Paced"],
-        ["lỗi mất cảm nhận thất", "ventricular undersensing"],
-        ["Trục trung gian", "Normal axis"],
-        ["Trục lệch trái", "Left axis deviation"],
-        ["Trục lệch phải", "Right axis deviation"],
-        ["Trục vô định", "Extreme axis deviation"],
-        ["Các khoảng đo bình thường", "Normal intervals"],
-        ["QRS rộng", "Wide QRS"],
-        ["PR ngắn", "Short PR"],
-        ["có sóng Delta", "with Delta wave"],
-        ["bình thường", "normal"],
-        ["Bình thường", "Normal"],
-        ["tăng", "elevated"],
-        ["Tăng", "Elevated"],
-        ["giảm", "decreased"],
-        ["Giảm", "Decreased"],
-        ["Cấp cứu", "Emergency"],
-        ["Khoa Hồi sức ngoại", "Surgical ICU"],
-        ["Khoa Tim mạch", "Cardiology Ward"],
-        ["Khoa Tiêu hóa", "Gastroenterology Ward"],
-        ["Cấp cứu nội khoa", "Medical Emergency"],
-        ["Khoa Thận nội tiết", "Nephrology Ward"],
-        ["Hô hấp", "Respiratory"],
-        ["Toan AG Tăng", "Metabolic High AG"],
-        ["Toan AG Thường", "Metabolic Normal AG"],
-        ["Bẫy Lâm Sàng", "Clinical Traps"],
-        ["Tất cả", "All"],
-        ["Khí Máu Động Mạch", "Arterial Blood Gas"],
-        ["Điện Tâm Đồ (ECG)", "Electrocardiogram (ECG)"],
-        ["Trình Luyện Khí Máu Lâm Sàng", "Clinical Blood Gas Practice Workbench"],
-        ["Suite Chẩn Đoán Lâm Sàng Cao Cấp", "Advanced Clinical Diagnostic Suite"],
-        ["Tích hợp Điện tâm đồ & Khí máu động mạch", "Integrated ECG & ABG Practice Workbench"],
-        ["BỆNH SỬ LÂM SÀNG", "CLINICAL HISTORY"],
-        ["ĐỐI CHIẾU CƠ CHẾ", "PHYSIOLOGICAL MECHANISM"],
-        ["CHẨN ĐOÁN XÁC ĐỊNH", "DEFINITIVE DIAGNOSIS"],
-        ["XỬ TRÍ CẤP CỨU", "EMERGENCY MANAGEMENT"],
-        ["PHÁC ĐỒ XỬ TRÍ CẤP CỨU", "EMERGENCY PROTOCOL"],
-        ["VÙNG TỔN THƯƠNG PHÂN PHỐI", "INFARCT TERRITORY"],
-        ["KẾT QUẢ ĐÁNH GIÁ", "EVALUATION RESULTS"],
-        ["điểm", "points"],
-        ["Đúng", "Correct"],
-        ["Sai", "Incorrect"],
-        ["Chưa chọn", "Not selected"]
-      ];
-
-      for (let m of mappings) {
-        let escaped = m[0].replace(/[-\/\\^$*+?.()|[\\\]{}]/g, '\\$&');
-        let re = new RegExp(escaped, 'g');
-        t = t.replace(re, m[1]);
-      }
-      return t;
-    }
-
-    function getLocalizedVitals(vitals, lang) {
-      return vitals.map(v => {
-        let label = v.label;
-        let unit = v.unit;
-        if (lang === 'en') {
-          if (label === 'Mạch') { label = 'HR'; if (unit === '/phút') unit = 'bpm'; }
-          else if (label === 'Huyết áp') { label = 'BP'; }
-          else if (label === 'Nhịp thở') { label = 'RR'; if (unit === '/phút') unit = '/min'; }
-          else if (label === 'Nhiệt độ') { label = 'Temp'; }
-          else if (label === 'Tri giác') { label = 'GCS'; if (unit === 'điểm') unit = 'pts'; }
-        }
-        return { ...v, label, unit };
-      });
-    }
-
-    function getLocalizedLabItem(key, item, lang) {
-      if (!item) return null;
-      let label = item.label;
-      let ref = item.ref || '—';
-      let val = item.val;
-      if (lang === 'en') {
-        if (label === 'Ceton niệu') label = 'Urinary Ketone';
-        if (label === 'Na⁺ niệu') label = 'Urinary Na⁺';
-        if (label === 'K⁺ niệu') label = 'Urinary K⁺';
-        if (label === 'Cl⁻ niệu') label = 'Urinary Cl⁻';
-        if (label === 'Osm đo được') label = 'Measured Osm';
-        ref = ref.replace('đến', 'to').replace('Âm tính', 'Negative');
-        if (val === 'Âm tính') val = 'Negative';
-      }
-      return { ...item, label, ref, val };
-    }
-
-    function setLanguage(lang) {
-      currentLang = lang;
-      localStorage.setItem('currentLang', lang);
-      
-      const btnVI = document.getElementById('btnLangVI');
-      const btnEN = document.getElementById('btnLangEN');
-      if (btnVI && btnEN) {
-        if (lang === 'en') {
-          btnVI.className = "px-2 py-0.5 rounded text-[10px] font-bold transition-all text-slate-500 hover:text-slate-700";
-          btnEN.className = "px-2 py-0.5 rounded text-[10px] font-bold transition-all shadow-sm bg-white text-slate-800 border border-slate-200";
-        } else {
-          btnVI.className = "px-2 py-0.5 rounded text-[10px] font-bold transition-all shadow-sm bg-white text-slate-800 border border-slate-200";
-          btnEN.className = "px-2 py-0.5 rounded text-[10px] font-bold transition-all text-slate-500 hover:text-slate-700";
-        }
-      }
-      translateUi();
-    }
-
-    function translateUi() {
-      const dict = TRANSLATIONS[currentLang];
-      
-      // Update simple static IDs
-      const elMap = {
-        'tabABG': dict.tabABG,
-        'tabECG': dict.tabECG,
-        'appSubtitle': dict.appSubtitle,
-        'prevBtn': dict.navPrev,
-        'nextBtn': dict.navNext,
-        'abgCaseHpiHeader': dict.abgHpiHeader,
-        'ecgCaseHpiHeader': dict.ecgHpiHeader,
-        'abgLabsHeader': dict.labsHeader,
-        'ecgCanvasHeader': dict.ecgCanvasHeader,
-        'abgScoreLabel': dict.scoreLabel,
-        'abgMechanismLabel': dict.mechanismLabel,
-        'abgDiagnosisLabel': dict.diagnosisLabel,
-        'abgManagementLabel': dict.managementLabel,
-        'ecgScoreLabel': dict.scoreLabel,
-        'ecgMechanismLabel': dict.mechanismLabel,
-        'ecgDiagnosisLabel': dict.diagnosisLabel,
-        'ecgTerritoryLabel': dict.territoryLabel,
-        'ecgManagementLabel': dict.managementLabel,
-        'abgRestartBtn': dict.restart,
-        'ecgRestartBtn': dict.restart,
-        'abgStepHeader0': dict.step0_title,
-        'abgStepDesc0': dict.step0_desc,
-        'abgStepHint0': dict.step0_hint,
-        'abgStepHeader1': dict.step1_title,
-        'abgStepDesc1': dict.step1_desc,
-        'abgStepHeader2': dict.step2_title,
-        'abgStepDesc2': dict.step2_desc,
-        'abgStepHeader3': dict.step3_title,
-        'abgStepDesc3': dict.step3_desc,
-        'abgStepScratch3': dict.step3_scratch,
-        'abgStepHeader4': dict.step4_title,
-        'abgStepDesc4': dict.step4_desc,
-        'abgStepHeader5': dict.step5_title,
-        'abgStepDesc5': dict.step5_desc,
-        'abgStepHeader6': dict.step6_title,
-        'abgStepDesc6': dict.step6_desc,
-        'ecgStepHeader1': dict.ecg_step1_title,
-        'ecgStepDesc1': dict.ecg_step1_desc,
-        'ecgStepHeader2': dict.ecg_step2_title,
-        'ecgStepDesc2': dict.ecg_step2_desc,
-        'ecgStepHeader3': dict.ecg_step3_title,
-        'ecgStepDesc3': dict.ecg_step3_desc,
-        'ecgStepHeader4': dict.ecg_step4_title,
-        'ecgStepDesc4': dict.ecg_step4_desc,
-        'ecgStepHeader5': dict.ecg_step5_title,
-        'ecgStepDesc5': dict.ecg_step5_desc,
-        'ecgStepHeader6': dict.ecg_step6_title,
-        'ecgStepDesc6': dict.ecg_step6_desc
-      };
-      
-      for (let [id, val] of Object.entries(elMap)) {
-        const el = document.getElementById(id);
-        if (el) el.innerHTML = val;
-      }
-      
-      const scratchInput = document.getElementById('abgStepScratchInput3');
-      if (scratchInput) scratchInput.placeholder = dict.step3_scratch_placeholder;
-
-      // Translate Vitals Headers
-      document.querySelectorAll('.abg-vitals-header-tag').forEach(el => {
-        el.textContent = dict.vitalsHeader;
-      });
-
-      // Translate Table Column Headers
-      const isEn = currentLang === 'en';
-      document.querySelectorAll('.abg-col-index').forEach(el => el.textContent = isEn ? 'Parameter' : 'Chỉ số');
-      document.querySelectorAll('.abg-col-value').forEach(el => el.textContent = isEn ? 'Value' : 'Trị số');
-      document.querySelectorAll('.abg-col-eval').forEach(el => el.textContent = isEn ? 'Evaluation' : 'Đánh giá');
-      document.querySelectorAll('.abg-col-ref').forEach(el => el.textContent = isEn ? 'Ref Range' : 'Khoảng Ref');
-      
-      const abgMainLabsTitle = document.getElementById('abgMainLabsTitle');
-      if (abgMainLabsTitle) abgMainLabsTitle.textContent = isEn ? 'Arterial Blood Gas' : 'Khí Máu Động Mạch';
-      const abgExtraLabsTitle = document.getElementById('abgExtraLabsTitle');
-      if (abgExtraLabsTitle) abgExtraLabsTitle.textContent = isEn ? 'Electrolytes & Chemistry' : 'Điện Giải & Sinh Hóa';
-
-      // Translate filter buttons
-      document.querySelectorAll('.abg-filter-btn').forEach(btn => {
-        const filter = btn.getAttribute('data-filter');
-        if (filter === 'all') btn.textContent = isEn ? 'All (35)' : 'Tất cả (35)';
-        else if (filter === 'Respiratory') btn.textContent = isEn ? 'Resp' : 'Hô hấp';
-        else if (filter === 'Metabolic_High_AG') btn.textContent = isEn ? 'Met High AG' : 'Toan AG Tăng';
-        else if (filter === 'Metabolic_Normal_AG') btn.textContent = isEn ? 'Met Normal AG' : 'Toan AG Thường';
-        else if (filter === 'Clinical_Trap') btn.textContent = isEn ? 'Traps' : 'Bẫy Lâm Sàng';
-      });
-
-      // Translate progress trackers text
-      const abgLabels = isEn ? ["pH", "Primary", "Comp", "AG", "Delta", "Oxygen"] : ["pH", "Vế đầu", "Bù trừ", "AG", "Delta", "Oxy"];
-      const ecgLabels = isEn ? ["Rate", "Rhythm", "Axis", "Interval", "Hypertrophy", "Ischemia"] : ["Tần số", "Nhịp", "Trục", "Khoảng", "Phì đại", "Tổn thương"];
-      for (let i = 1; i <= 6; i++) {
-        const abgTxt = document.getElementById(`abgTxt${i}`);
-        if (abgTxt) abgTxt.textContent = abgLabels[i - 1];
-        const ecgTxt = document.getElementById(`etxt${i}`);
-        if (ecgTxt) ecgTxt.textContent = ecgLabels[i - 1];
-      }
-
-      // Translate all data-translate-vi elements
-      document.querySelectorAll('[data-translate-vi]').forEach(el => {
-        el.innerHTML = isEn ? el.getAttribute('data-translate-en') : el.getAttribute('data-translate-vi');
-      });
-
-      // Repopulate case selector with correct language
-      populateCaseSelector();
-
-      // Rerender active clinical info
-      if (currentModule === 'ABG') {
-        const c = CASES_ABG[currentAbgCaseIdx];
-        document.getElementById('abgCaseTitle').textContent = isEn ? (c.title_en || translateText(c.title)) : c.title;
-        document.getElementById('abgCaseDemographic').textContent = isEn ? (c.demographic_en || translateText(c.demographic)) : c.demographic;
-        document.getElementById('abgCaseHPI').textContent = isEn ? (c.hpi_en || translateText(c.hpi)) : c.hpi;
-        renderAbgVitals(c.vitals);
-        renderAbgLabs(c.labs);
-        
-        // Update active step UI components
-        if (currentAbgStep >= 1 && currentAbgStep <= 6) {
-          updateAbgSelfCalculatingGuide(currentAbgStep);
-          // Redraw active step options if dynamic
-          if (currentAbgStep === 5 || currentAbgStep === 6) {
-            transitionAbgStep(currentAbgStep);
-          }
-        } else if (currentAbgStep === 0) {
-          if (step0Phase === 'feedback') {
-            const feedbackBox = document.getElementById('abgInstantFeedbackBox0');
-            const isCorrect = userPrediction === c.answers.prediction;
-            const teaserText = isEn ? (c.teaser_en || translateText(c.teaser)) : c.teaser;
-            if (isCorrect) {
-              feedbackBox.innerHTML = `<strong>${isEn ? '✅ Correct!' : '✅ Chính xác!'}</strong> ${isEn ? 'Your clinical prediction perfectly matches the pathophysiology.' : 'Dự đoán lâm sàng của bạn hoàn toàn khớp với sinh lý bệnh.'}<br><br><em>${isEn ? 'Mechanism:' : 'Cơ chế:'}</em> ${teaserText}`;
-            } else {
-              feedbackBox.innerHTML = `<strong>${isEn ? '❌ Incorrect!' : '❌ Chưa chính xác!'}</strong> ${isEn ? 'Please correlate with the newly unlocked laboratory values.' : 'Hãy đối chiếu lại số liệu vừa mở khóa.'}<br><br><em>${isEn ? 'Mechanism:' : 'Cơ chế:'}</em> ${teaserText}`;
-            }
-            document.getElementById('abgActionBtnText').textContent = isEn ? "Proceed to Detailed Analysis (Step 1) ➡️" : "Tiến hành Phân tích Chi tiết (Sang Bước 1) ➡️";
-          } else {
-            document.getElementById('abgActionBtnText').textContent = isEn ? "Submit & Unlock Labs" : "Submit & Unlock Labs";
-          }
-        } else if (currentAbgStep === 7) {
-          finalizeAbgCase();
-        }
-      } else {
-        const c = CASES_ECG[currentEcgCaseIdx];
-        document.getElementById('ecgCaseTitle').textContent = isEn ? (c.title_en || translateText(c.title)) : c.title;
-        document.getElementById('ecgCaseDemographic').textContent = isEn ? (c.demographic_en || translateText(c.demographic)) : c.demographic;
-        document.getElementById('ecgCaseHPI').textContent = isEn ? (c.hpi_en || translateText(c.hpi)) : c.hpi;
-        document.getElementById('ecgStripInfo').textContent = isEn ? (c.stripInfo_en || translateText(c.stripInfo)) : c.stripInfo;
-        renderEcgVitals(c.vitals);
-        
-        if (currentEcgStep >= 1 && currentEcgStep <= 6) {
-          updateEcgSelfCalculatingGuide(currentEcgStep);
-        } else if (currentEcgStep === 7) {
-          finalizeEcgCase();
-        }
-      }
-    }
   <script>
     // ==========================================
     // 1. ABG MEDICAL CASES DATABASE (7 CASES)
@@ -4336,80 +3784,6 @@
         currentModule = savedModule;
       }
       switchModule(currentModule);
-
-      // Language setup
-      const savedLang = localStorage.getItem('currentLang');
-      if (savedLang !== null) {
-        currentLang = savedLang;
-      }
-      
-      // Inject explicit English localization properties for Cases 31-35 (index 30-34)
-      if (CASES_ABG[30]) {
-        CASES_ABG[30].title_en = "Venous Sampling Artifact";
-        CASES_ABG[30].demographic_en = "Male, 28 years old - Surgical ICU";
-        CASES_ABG[30].hpi_en = "A 28-year-old male, post-operative day 1, fully conscious, pinkish skin, no dyspnea. SpO2 on the hand monitor shows 97%, but the ABG results show abnormally low pO2 and SaO2.";
-        CASES_ABG[30].teaser_en = "The patient's actual SpO2 is 97% and clinically he is fully awake, pinkish, and has no respiratory distress. However, the arterial blood gas shows a pO2 of 40 mmHg and SaO2 of 72% (indicating severe respiratory failure). This conflict indicates that the blood sample was contaminated with venous blood during draw, leading to venous blood gas values (lower pH, higher pCO2, and very low pO2).";
-        CASES_ABG[30].diagnosis_en = "Invalid blood sample due to venous blood contamination (Venous Sampling Artifact).";
-        CASES_ABG[30].management_en = [
-          "Draw a new arterial blood gas sample, ensuring proper needle placement in the radial or femoral artery.",
-          "Correlate blood gas readings with clinical signs, respiratory rate, and SpO2 on the monitor before any respiratory interventions.",
-          "Expel all air bubbles and run the sample immediately."
-        ];
-      }
-      
-      if (CASES_ABG[31]) {
-        CASES_ABG[31].title_en = "Air Bubble Contamination Artifact";
-        CASES_ABG[31].demographic_en = "Female, 19 years old - Medical Emergency Room";
-        CASES_ABG[31].hpi_en = "A 19-year-old female presents with anxiety and mild tachypnea. The blood draw syringe had small air bubbles that were not expelled before running the sample in the analyzer.";
-        CASES_ABG[31].teaser_en = "The patient is breathing room air (FiO2 21%), making a PaO2 of 145 mmHg physiologically impossible (maximum alveolar oxygen pressure on room air is ~100-110 mmHg). This is caused by air bubbles in the syringe diffusing oxygen into the sample, artificially increasing PaO2 and decreasing PaCO2.";
-        CASES_ABG[31].diagnosis_en = "Technical artifact due to air bubbles in the blood sample (Air Bubble Artifact).";
-        CASES_ABG[31].management_en = [
-          "Expel all air bubbles from the syringe immediately after blood collection.",
-          "Cap the syringe tightly with a dedicated cap to prevent exposure to ambient air.",
-          "Reassure the patient to reduce anxiety-induced hyperventilation."
-        ];
-      }
-
-      if (CASES_ABG[32]) {
-        CASES_ABG[32].title_en = "Alcoholic Ketoacidosis + Vomiting (Hidden Triple Disorder)";
-        CASES_ABG[32].demographic_en = "Male, 48 years old - Medical Emergency";
-        CASES_ABG[32].hpi_en = "A 48-year-old male with a history of severe alcoholism, fasting for 4 days and vomiting continuously for the past 24 hours. Presents with lethargy and deep breathing.";
-        CASES_ABG[32].teaser_en = "The pH, pCO2, and HCO3- are completely within normal limits (7.40 / 40 / 24). However, the Anion Gap is elevated at 26 mEq/L, indicating a severe high Anion Gap metabolic acidosis (alcoholic ketoacidosis). To maintain HCO3- at 24, a concomitant metabolic alkalosis must be present due to vomiting (loss of HCl, which raises HCO3- by 14 mEq/L). This is a highly dangerous, self-canceling mixed acid-base disorder!";
-        CASES_ABG[32].diagnosis_en = "High Anion Gap Metabolic Acidosis (AKA due to starvation/alcohol) combined with Metabolic Alkalosis (due to vomiting) and inadequate respiratory compensation (Triple Disorder with self-canceling values).";
-        CASES_ABG[32].management_en = [
-          "Intravenous infusion of 5% Dextrose in 0.9% Normal Saline to reverse ketoacidosis and restore intravascular volume.",
-          "Administer intravenous Thiamine (Vitamin B1) BEFORE administering glucose to prevent Wernicke's encephalopathy.",
-          "Closely monitor electrolyte levels (especially Potassium, which will drop rapidly as acidosis is corrected)."
-        ];
-      }
-
-      if (CASES_ABG[33]) {
-        CASES_ABG[33].title_en = "Hypoalbuminemia Masked Anion Gap";
-        CASES_ABG[33].demographic_en = "Male, 62 years old - Gastroenterology Ward";
-        CASES_ABG[33].hpi_en = "A 62-year-old male with Child-Pugh C liver cirrhosis presents with spontaneous bacterial peritonitis. Respiration is rapid and shallow.";
-        CASES_ABG[33].teaser_en = "In patients with severe hypoalbuminemia, every 10 g/L decrease in serum Albumin reduces the baseline Anion Gap by 2.5 mEq/L. The patient's Albumin is 16 g/L (a decrease of 24 g/L), lowering the baseline AG by 6 mEq/L. Therefore, the measured Raw AG of 9 mEq/L actually corresponds to a Corrected AG of 15 mEq/L, revealing a hidden High AG Metabolic Acidosis caused by peritonitis.";
-        CASES_ABG[33].diagnosis_en = "High Anion Gap Metabolic Acidosis combined with Normal Anion Gap Metabolic Acidosis (NAGMA) due to spontaneous bacterial peritonitis (SBP) in the setting of severe hypoalbuminemia in liver cirrhosis.";
-        CASES_ABG[33].management_en = [
-          "Perform paracentesis and fluid analysis to confirm Spontaneous Bacterial Peritonitis (SBP).",
-          "Initiate broad-spectrum IV antibiotics (Cefotaxime or Ceftriaxone) combined with intravenous Albumin (1.5g/kg on Day 1, 1g/kg on Day 3).",
-          "Closely monitor for renal failure (hepatorenal syndrome) and serum lactate levels."
-        ];
-      }
-
-      if (CASES_ABG[34]) {
-        CASES_ABG[34].title_en = "Diuretic-Induced Metabolic Alkalosis & Urinary Chloride Paradox";
-        CASES_ABG[34].demographic_en = "Female, 67 years old - Cardiology Ward";
-        CASES_ABG[34].hpi_en = "A 67-year-old female with heart failure on high-dose loop diuretic (Furosemide) at home, admitted with muscle weakness.";
-        CASES_ABG[34].teaser_en = "The patient has metabolic alkalosis due to loop diuretics (which causes loss of fluid rich in Cl- relative to HCO3-). Dehydration triggers the RAAS system to maximize sodium and water retention, lowering urinary chloride to < 10 mEq/L. A low urinary chloride (< 10 mEq/L) indicates that this condition is responsive to IV 0.9% Normal Saline to replace chloride and restore intravascular volume, allowing the kidneys to excrete bicarbonate.";
-        CASES_ABG[34].diagnosis_en = "Volume-depleted, chloride-responsive metabolic alkalosis due to loop diuretic overuse.";
-        CASES_ABG[34].management_en = [
-          "Temporarily discontinue loop diuretics (Furosemide).",
-          "Administer intravenous 0.9% Normal Saline to restore intravascular volume and provide chloride for renal bicarbonate excretion.",
-          "Aggressively supplement potassium (KCl) intravenously/orally due to alkalosis and renal potassium wasting."
-        ];
-      }
-
-      setLanguage(currentLang);
     });
 
     window.addEventListener('resize', () => {
@@ -4491,19 +3865,15 @@
 
     function populateCaseSelector() {
       const select = document.getElementById('caseSelect');
-      if (!select) return;
       select.innerHTML = '';
-      const isEn = currentLang === 'en';
       if (currentModule === 'ABG') {
         CASES_ABG.forEach((c, index) => {
           if (matchAbgFilter(c, activeAbgFilter)) {
             const opt = document.createElement('option');
             opt.value = index;
             const score = completedCasesScores.abg[index];
-            const scoreSuffix = score !== undefined ? (isEn ? ` (${score}/6 pts)` : ` (${score}/6đ)`) : '';
-            const rawTitle = isEn ? (c.title_en || translateText(c.title)) : c.title;
-            const prefix = isEn ? "ABG Case" : "Khí máu Ca";
-            opt.textContent = `${prefix} ${index + 1}: ${rawTitle.split('(')[0].trim()}${scoreSuffix}`;
+            const scoreSuffix = score !== undefined ? ` (${score}/6đ)` : '';
+            opt.textContent = `Khí máu Ca ${index + 1}: ${c.title.split('(')[0].trim()}${scoreSuffix}`;
             select.appendChild(opt);
           }
         });
@@ -4513,10 +3883,8 @@
           const opt = document.createElement('option');
           opt.value = index;
           const score = completedCasesScores.ecg[index];
-          const scoreSuffix = score !== undefined ? (isEn ? ` (${score}/6 pts)` : ` (${score}/6đ)`) : '';
-          const rawTitle = isEn ? (c.title_en || translateText(c.title)) : c.title;
-          const prefix = isEn ? "ECG Case" : "ECG Ca";
-          opt.textContent = `${prefix} ${index + 1}: ${rawTitle.split('(')[0].trim()}${scoreSuffix}`;
+          const scoreSuffix = score !== undefined ? ` (${score}/6đ)` : '';
+          opt.textContent = `ECG Ca ${index + 1}: ${c.title.split('(')[0].trim()}${scoreSuffix}`;
           select.appendChild(opt);
         });
         select.value = currentEcgCaseIdx;
@@ -4679,13 +4047,12 @@
         low: 'text-red-500 font-bold bg-red-50 border-red-100',
         normal: 'text-slate-700 bg-slate-50 border-slate-100'
       };
-      const localized = getLocalizedVitals(vitals, currentLang);
-      localized.forEach(v => {
+      vitals.forEach(v => {
         const div = document.createElement('div');
-        div.className = `border rounded p-1.5 text-center flex flex-col justify-center \${statusColors[v.status] || statusColors.normal}`;
+        div.className = `border rounded p-1.5 text-center flex flex-col justify-center ${statusColors[v.status] || statusColors.normal}`;
         div.innerHTML = `
-          <p class="text-[9px] text-slate-400 font-medium uppercase tracking-tight">\${v.label}</p>
-          <p class="mono text-xs mt-0.5 font-extrabold leading-none">\${v.val}<span class="text-[8px] font-medium ml-0.5">\${v.unit}</span></p>
+          <p class="text-[9px] text-slate-400 font-medium uppercase tracking-tight">${v.label}</p>
+          <p class="mono text-xs mt-0.5 font-extrabold leading-none">${v.val}<span class="text-[8px] font-medium ml-0.5">${v.unit}</span></p>
         `;
         grid.appendChild(div);
       });
@@ -4697,16 +4064,15 @@
       mainBody.innerHTML = '';
       const mainKeys = ['pH', 'pCO2', 'pO2', 'hco3', 'be', 'saO2'];
       mainKeys.forEach(k => {
-        const rawItem = labs[k];
-        if (!rawItem) return;
-        const item = getLocalizedLabItem(k, rawItem, currentLang);
+        const item = labs[k];
+        if (!item) return;
         const tr = document.createElement('tr');
         tr.className = 'hover:bg-slate-50 transition-colors';
         tr.innerHTML = `
-          <td class="py-1 font-semibold text-slate-500">\${item.label}</td>
-          <td class="py-1 text-right mono font-extrabold text-slate-800">\${item.val}</td>
-          <td class="py-1 text-center">\${getLabStatusBadge(k, item.val)}</td>
-          <td class="py-1 text-right text-slate-400 mono text-[10px]">\${item.ref}</td>
+          <td class="py-1 font-semibold text-slate-500">${item.label}</td>
+          <td class="py-1 text-right mono font-extrabold text-slate-800">${item.val}</td>
+          <td class="py-1 text-center">${getLabStatusBadge(k, item.val)}</td>
+          <td class="py-1 text-right text-slate-400 mono text-[10px]">${item.ref}</td>
         `;
         mainBody.appendChild(tr);
       });
@@ -4714,18 +4080,17 @@
       // Extra chemistry
       const extraBody = document.getElementById('abgLabExtraBody');
       extraBody.innerHTML = '';
-      const extraKeys = ['na', 'cl', 'k', 'albumin', 'lactate', 'glucose', 'ceton'];
+      const extraKeys = ['na', 'cl', 'k', 'albumin', 'lactate', 'glucose'];
       extraKeys.forEach(k => {
-        const rawItem = labs[k];
+        const item = labs[k];
         const tr = document.createElement('tr');
         tr.className = 'hover:bg-slate-50 transition-colors';
-        if (rawItem) {
-          const item = getLocalizedLabItem(k, rawItem, currentLang);
+        if (item) {
           tr.innerHTML = `
-            <td class="py-1 font-semibold text-slate-500">\${item.label}</td>
-            <td class="py-1 text-right mono font-extrabold text-slate-800">\${item.val}</td>
-            <td class="py-1 text-center">\${getLabStatusBadge(k, item.val)}</td>
-            <td class="py-1 text-right text-slate-400 mono text-[10px]">\${item.ref}</td>
+            <td class="py-1 font-semibold text-slate-500">${item.label}</td>
+            <td class="py-1 text-right mono font-extrabold text-slate-800">${item.val}</td>
+            <td class="py-1 text-center">${getLabStatusBadge(k, item.val)}</td>
+            <td class="py-1 text-right text-slate-400 mono text-[10px]">${item.ref}</td>
           `;
         } else {
           tr.innerHTML = `
@@ -4739,24 +4104,22 @@
       });
 
       // Advanced parameters if present
-      const isEn = currentLang === 'en';
       const advKeys = [
-        { key: 'measuredOsm', label: isEn ? 'Measured Osm' : 'Osm đo được', ref: '275 - 295 mOsm/kg' },
-        { key: 'uNa', label: isEn ? 'Urinary Na⁺' : 'Na⁺ niệu', ref: '—' },
-        { key: 'uK', label: isEn ? 'Urinary K⁺' : 'K⁺ niệu', ref: '—' },
-        { key: 'uCl', label: isEn ? 'Urinary Cl⁻' : 'Cl⁻ niệu', ref: '—' }
+        { key: 'measuredOsm', label: 'Osm đo được', ref: '275 - 295 mOsm/kg' },
+        { key: 'uNa', label: 'Na⁺ niệu', ref: '—' },
+        { key: 'uK', label: 'K⁺ niệu', ref: '—' },
+        { key: 'uCl', label: 'Cl⁻ niệu', ref: '—' }
       ];
       advKeys.forEach(itemInfo => {
-        const rawItem = labs[itemInfo.key];
-        if (rawItem) {
-          const item = getLocalizedLabItem(itemInfo.key, rawItem, currentLang);
+        const item = labs[itemInfo.key];
+        if (item) {
           const tr = document.createElement('tr');
           tr.className = 'hover:bg-slate-50 transition-colors border-t border-slate-100 bg-violet-50/20';
           tr.innerHTML = `
-            <td class="py-1 font-bold text-violet-600">\${item.label}</td>
-            <td class="py-1 text-right mono font-extrabold text-violet-850">\${item.val}</td>
-            <td class="py-1 text-center">\${getLabStatusBadge(itemInfo.key, item.val)}</td>
-            <td class="py-1 text-right text-slate-400 mono text-[10px]">\${item.ref}</td>
+            <td class="py-1 font-bold text-violet-600">${item.label || itemInfo.label}</td>
+            <td class="py-1 text-right mono font-extrabold text-violet-850">${item.val}</td>
+            <td class="py-1 text-center">${getLabStatusBadge(itemInfo.key, item.val)}</td>
+            <td class="py-1 text-right text-slate-400 mono text-[10px]">${item.ref || itemInfo.ref}</td>
           `;
           extraBody.appendChild(tr);
         }
@@ -4767,14 +4130,10 @@
       if (warningBox) {
         if (currentAbgCaseIdx === 30) {
           warningBox.classList.remove('hidden');
-          warningBox.innerHTML = isEn 
-            ? `⚠️ CLINICAL WARNING: The patient's actual SpO₂ measured on the hand monitor is 97%, but the ABG result shows PaO₂ = 40 mmHg and SaO₂ = 72%. Pay attention to this extreme discrepancy!`
-            : `⚠️ CẢNH BÁO LÂM SÀNG: SpO₂ thực tế đo trên monitor tay của bệnh nhân là 97%, nhưng kết quả khí máu trả về PaO₂ = 40 mmHg và SaO₂ = 72%. Hãy chú ý sự đối lập cực độ này!`;
+          warningBox.innerHTML = `⚠️ CẢNH BÁO LÂM SÀNG: SpO₂ thực tế đo trên monitor tay của bệnh nhân là 97%, nhưng kết quả khí máu trả về PaO₂ = 40 mmHg và SaO₂ = 72%. Hãy chú ý sự đối lập cực độ này!`;
         } else if (currentAbgCaseIdx === 31) {
           warningBox.classList.remove('hidden');
-          warningBox.innerHTML = isEn
-            ? `⚠️ CLINICAL WARNING: The patient is breathing room air (FiO₂ 21%) but the measured PaO₂ surged to 145 mmHg. Think about what the maximum atmospheric oxygen partial pressure can be!`
-            : `⚠️ CẢNH BÁO LÂM SÀNG: Bệnh nhân thở khí trời (FiO₂ 21%) nhưng PaO₂ đo được vọt lên tới 145 mmHg. Hãy suy nghĩ xem áp suất riêng phần của oxy trong khí quyển tối đa là bao nhiêu!`;
+          warningBox.innerHTML = `⚠️ CẢNH BÁO LÂM SÀNG: Bệnh nhân thở khí trời (FiO₂ 21%) nhưng PaO₂ đo được vọt lên tới 145 mmHg. Hãy suy nghĩ xem áp suất riêng phần của oxy trong khí quyển tối đa là bao nhiêu!`;
         } else {
           warningBox.classList.add('hidden');
         }
@@ -4826,13 +4185,12 @@
         if (num < 10) status = "low";
       }
 
-      const isEn = currentLang === 'en';
       if (status === "low") {
-        return `<span class="px-1 py-0.2 rounded text-[9px] font-bold bg-rose-50 text-rose-600 border border-rose-100">\${isEn ? '↓ Low' : '↓ Thấp'}</span>`;
+        return `<span class="px-1 py-0.2 rounded text-[9px] font-bold bg-rose-50 text-rose-600 border border-rose-100">↓ Thấp</span>`;
       } else if (status === "high") {
-        return `<span class="px-1 py-0.2 rounded text-[9px] font-bold bg-amber-50 text-amber-600 border border-amber-100">\${isEn ? '↑ High' : '↑ Cao'}</span>`;
+        return `<span class="px-1 py-0.2 rounded text-[9px] font-bold bg-amber-50 text-amber-600 border border-amber-100">↑ Cao</span>`;
       } else {
-        return `<span class="px-1 py-0.2 rounded text-[9px] font-bold bg-emerald-50 text-emerald-600 border border-emerald-100">\${isEn ? 'Normal' : 'Bình thường'}</span>`;
+        return `<span class="px-1 py-0.2 rounded text-[9px] font-bold bg-emerald-50 text-emerald-600 border border-emerald-100">Bình thường</span>`;
       }
     }
 
@@ -4875,7 +4233,6 @@
 
     function handleAbgNextStep() {
       const c = CASES_ABG[currentAbgCaseIdx];
-      const isEn = currentLang === 'en';
       if (currentAbgStep === 0) {
         if (step0Phase === 'guess') {
           // Unlock labs by removing blur-md and pointer-events-none
@@ -4884,20 +4241,19 @@
           
           const lockBadge = document.getElementById('abgLockBadge');
           lockBadge.className = 'flex items-center gap-1 text-[9px] font-bold text-emerald-600 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full';
-          lockBadge.innerHTML = `<svg class="w-3.5 h-3.5 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a5 5 0 00-5 5v2a2 2 0 00-2 2v5a2 2 0 002 2h10a2 2 0 002-2v-5a2 2 0 00-2-2H7V7a3 3 0 016 0v2h2V7a5 5 0 00-5-5z"></path></svg><span>\${isEn ? 'Unlocked' : 'Đã mở khóa'}</span>`;
+          lockBadge.innerHTML = `<svg class="w-3.5 h-3.5 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a5 5 0 00-5 5v2a2 2 0 00-2 2v5a2 2 0 002 2h10a2 2 0 002-2v-5a2 2 0 00-2-2H7V7a3 3 0 016 0v2h2V7a5 5 0 00-5-5z"></path></svg><span>Đã mở khóa</span>`;
 
           // Show Instant Feedback Box
           const feedbackBox = document.getElementById('abgInstantFeedbackBox0');
           if (feedbackBox) {
             feedbackBox.classList.remove('hidden');
             const isCorrect = userPrediction === c.answers.prediction;
-            const teaserText = isEn ? (c.teaser_en || translateText(c.teaser)) : c.teaser;
             if (isCorrect) {
               feedbackBox.className = "mb-3 p-2.5 rounded-lg border border-emerald-250 bg-emerald-50 text-emerald-900 text-xs leading-relaxed";
-              feedbackBox.innerHTML = `<strong>\${isEn ? '✅ Correct!' : '✅ Chính xác!'}</strong> \${isEn ? 'Your clinical prediction perfectly matches the pathophysiology.' : 'Dự đoán lâm sàng của bạn hoàn toàn khớp với sinh lý bệnh.'}<br><br><em>\${isEn ? 'Mechanism:' : 'Cơ chế:'}</em> \${teaserText}`;
+              feedbackBox.innerHTML = `<strong>✅ Chính xác!</strong> Dự đoán lâm sàng của bạn hoàn toàn khớp với sinh lý bệnh.<br><br><em>Cơ chế:</em> ${c.teaser}`;
             } else {
               feedbackBox.className = "mb-3 p-2.5 rounded-lg border border-rose-250 bg-rose-50 text-rose-900 text-xs leading-relaxed";
-              feedbackBox.innerHTML = `<strong>\${isEn ? '❌ Incorrect!' : '❌ Chưa chính xác!'}</strong> \${isEn ? 'Please correlate with the newly unlocked laboratory values.' : 'Hãy đối chiếu lại số liệu vừa mở khóa.'}<br><br><em>\${isEn ? 'Mechanism:' : 'Cơ chế:'}</em> \${teaserText}`;
+              feedbackBox.innerHTML = `<strong>❌ Chưa chính xác!</strong> Hãy đối chiếu lại số liệu vừa mở khóa.<br><br><em>Cơ chế:</em> ${c.teaser}`;
             }
           }
 
@@ -4908,7 +4264,7 @@
           }
 
           // Change button text
-          document.getElementById('abgActionBtnText').textContent = isEn ? "Proceed to Detailed Analysis (Step 1) ➡️" : "Tiến hành Phân tích Chi tiết (Sang Bước 1) ➡️";
+          document.getElementById('abgActionBtnText').textContent = "Tiến hành Phân tích Chi tiết (Sang Bước 1) ➡️";
           step0Phase = 'feedback';
         } else {
           document.getElementById('abgProgress').classList.remove('hidden');
@@ -4924,9 +4280,9 @@
       } else if (currentAbgStep >= 1 && currentAbgStep < 6) {
         updateAbgProgressIndicator(currentAbgStep, 'done');
         
-        document.getElementById(`abgStepContainer\${currentAbgStep}`).classList.add('hidden');
+        document.getElementById(`abgStepContainer${currentAbgStep}`).classList.add('hidden');
         currentAbgStep += 1;
-        document.getElementById(`abgStepContainer\${currentAbgStep}`).classList.remove('hidden');
+        document.getElementById(`abgStepContainer${currentAbgStep}`).classList.remove('hidden');
         
         transitionAbgStep(currentAbgStep);
       } else if (currentAbgStep === 6) {
@@ -4945,7 +4301,6 @@
       updateAbgSelfCalculatingGuide(stepNum);
 
       // Rebuild options dynamically for Step 5 and Step 6 traps
-      const isEn = currentLang === 'en';
       if (stepNum === 5) {
         const step5Options = document.querySelector('#abgStepContainer5 .space-y-1.5');
         if (currentAbgCaseIdx === 34) { // Case 35 (0-indexed 34)
@@ -4955,7 +4310,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '⚪ Not Applicable / Other Disorder' : '⚪ Không áp dụng / Rối loạn khác'}</span>
+                <span>⚪ Không áp dụng / Rối loạn khác</span>
               </div>
             </button>
             <button onclick="selectAbgOption(5, 'alk_cl_responsive', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -4963,7 +4318,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🟢 Chloride-responsive metabolic alkalosis (U-Cl < 10, IV saline indicated)' : '🟢 Kiềm chuyển hóa đáp ứng với Clo (U-Cl < 10, chỉ định truyền NaCl 0.9%)'}</span>
+                <span>🟢 Kiềm chuyển hóa đáp ứng với Clo (U-Cl < 10, chỉ định truyền NaCl 0.9%)</span>
               </div>
             </button>
             <button onclick="selectAbgOption(5, 'alk_cl_resistant', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -4971,7 +4326,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🔴 Chloride-resistant metabolic alkalosis (U-Cl > 20, due to Aldosteronism / adenoma)' : '🔴 Kiềm chuyển hóa kháng Clo (U-Cl > 20, do Cường Aldosterone / u tuyến)'}</span>
+                <span>🔴 Kiềm chuyển hóa kháng Clo (U-Cl > 20, do Cường Aldosterone / u tuyến)</span>
               </div>
             </button>
           `;
@@ -4982,7 +4337,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '⚪ Not Applicable / Normal AG (Delta Ratio N/A)' : '⚪ Không áp dụng / AG bình thường (Delta Ratio N/A)'}</span>
+                <span>⚪ Không áp dụng / AG bình thường (Delta Ratio N/A)</span>
               </div>
             </button>
             <button onclick="selectAbgOption(5, 'delta_under_04', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -4990,7 +4345,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🟡 Delta Ratio &lt; 0.4 (Concomitant NAGMA)' : '🟡 Delta Ratio &lt; 0.4 (Toan chuyển hóa NAGMA kèm theo)'}</span>
+                <span>🟡 Delta Ratio &lt; 0.4 (Toan chuyển hóa NAGMA kèm theo)</span>
               </div>
             </button>
             <button onclick="selectAbgOption(5, 'delta_pure_1_2', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -4998,7 +4353,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🟢 Delta Ratio 1.0 - 2.0 (Pure HAGMA)' : '🟢 Delta Ratio 1.0 - 2.0 (HAGMA đơn thuần)'}</span>
+                <span>🟢 Delta Ratio 1.0 - 2.0 (HAGMA đơn thuần)</span>
               </div>
             </button>
             <button onclick="selectAbgOption(5, 'delta_over_2', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -5006,7 +4361,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🔵 Delta Ratio &gt; 2.0 (Concomitant Metabolic Alkalosis)' : '🔵 Delta Ratio &gt; 2.0 (Kiềm chuyển hóa đi kèm)'}</span>
+                <span>🔵 Delta Ratio &gt; 2.0 (Kiềm chuyển hóa đi kèm)</span>
               </div>
             </button>
           `;
@@ -5020,7 +4375,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🟢 Normal gas exchange' : '🟢 Trao đổi khí bình thường'}</span>
+                <span>🟢 Trao đổi khí bình thường</span>
               </div>
             </button>
             <button onclick="selectAbgOption(6, 'venous_artifact', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -5028,7 +4383,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '⚠️ Invalid blood sample / Suspected technical artifact' : '⚠️ Mẫu máu không hợp lệ / Nghi ngờ sai số kĩ thuật'}</span>
+                <span>⚠️ Mẫu máu không hợp lệ / Nghi ngờ sai số kĩ thuật</span>
               </div>
             </button>
             <button onclick="selectAbgOption(6, 'ards_severe', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -5036,7 +4391,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🔴 Severe hypoxemia / Severe ARDS (P/F &lt; 100)' : '🔴 Giảm oxy nặng / Severe ARDS (P/F &lt; 100)'}</span>
+                <span>🔴 Giảm oxy nặng / Severe ARDS (P/F &lt; 100)</span>
               </div>
             </button>
           `;
@@ -5047,7 +4402,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🟢 Normal gas exchange' : '🟢 Trao đổi khí bình thường'}</span>
+                <span>🟢 Trao đổi khí bình thường</span>
               </div>
             </button>
             <button onclick="selectAbgOption(6, 'air_bubble_artifact', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -5055,7 +4410,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '⚠️ Technical artifact due to air bubbles' : '⚠️ Sai số kỹ thuật do lẫn bọt khí'}</span>
+                <span>⚠️ Sai số kỹ thuật do lẫn bọt khí</span>
               </div>
             </button>
             <button onclick="selectAbgOption(6, 'ards_severe', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -5063,7 +4418,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🔴 Severe hypoxemia / Severe ARDS (P/F &lt; 100)' : '🔴 Giảm oxy nặng / Severe ARDS (P/F &lt; 100)'}</span>
+                <span>🔴 Giảm oxy nặng / Severe ARDS (P/F &lt; 100)</span>
               </div>
             </button>
           `;
@@ -5074,7 +4429,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🟢 Normal gas exchange (P/F &gt; 300)' : '🟢 Trao đổi khí bình thường (P/F &gt; 300)'}</span>
+                <span>🟢 Trao đổi khí bình thường (P/F &gt; 300)</span>
               </div>
             </button>
             <button onclick="selectAbgOption(6, 'ards_mild', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -5082,7 +4437,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🟡 Mild hypoxemia / Mild ARDS (P/F 200 - 300)' : '🟡 Giảm oxy máu nhẹ / Mild ARDS (P/F 200 - 300)'}</span>
+                <span>🟡 Giảm oxy máu nhẹ / Mild ARDS (P/F 200 - 300)</span>
               </div>
             </button>
             <button onclick="selectAbgOption(6, 'ards_mod', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -5090,7 +4445,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🟠 Moderate hypoxemia / Moderate ARDS (P/F 100 - 200)' : '🟠 Giảm oxy trung bình / Moderate ARDS (P/F 100 - 200)'}</span>
+                <span>🟠 Giảm oxy trung bình / Moderate ARDS (P/F 100 - 200)</span>
               </div>
             </button>
             <button onclick="selectAbgOption(6, 'ards_severe', this)" class="option-btn border border-slate-200 rounded p-2 text-left text-xs bg-white hover:bg-slate-50 transition w-full flex items-center justify-between">
@@ -5098,7 +4453,7 @@
                 <div class="radio-indicator w-3.5 h-3.5 rounded-full border border-slate-300 flex items-center justify-center shrink-0">
                   <div class="radio-dot w-2 h-2 rounded-full bg-violet-600 hidden"></div>
                 </div>
-                <span>\${isEn ? '🔴 Severe hypoxemia / Severe ARDS (P/F &lt; 100)' : '🔴 Giảm oxy nặng / Severe ARDS (P/F &lt; 100)'}</span>
+                <span>🔴 Giảm oxy nặng / Severe ARDS (P/F &lt; 100)</span>
               </div>
             </button>
           `;
@@ -5108,7 +4463,7 @@
       // Restore selected state styling
       const savedVal = abgAnswers['s' + stepNum];
       if (savedVal !== undefined) {
-        const container = document.getElementById(`abgStepContainer\${stepNum}`);
+        const container = document.getElementById(`abgStepContainer${stepNum}`);
         container.querySelectorAll('.option-btn').forEach(b => {
           const onclickAttr = b.getAttribute('onclick') || '';
           if (onclickAttr.includes("'" + savedVal + "'") || onclickAttr.includes('"' + savedVal + '"')) {
@@ -5124,9 +4479,9 @@
       
       const btnText = document.getElementById('abgActionBtnText');
       if (stepNum === 6) {
-        btnText.textContent = isEn ? "Complete Analysis" : "Hoàn thành phân tích";
+        btnText.textContent = "Hoàn thành phân tích";
       } else {
-        btnText.textContent = isEn ? "Confirm & Continue" : "Xác nhận & Tiếp tục";
+        btnText.textContent = "Xác nhận & Tiếp tục";
       }
       updateAbgProgressIndicator(stepNum, 'active');
     }
@@ -5149,32 +4504,26 @@
 
     function updateAbgSelfCalculatingGuide(stepNum) {
       const c = CASES_ABG[currentAbgCaseIdx];
-      const guideBox = document.getElementById(`abgGuideBox\${stepNum}`);
+      const guideBox = document.getElementById(`abgGuideBox${stepNum}`);
       if (!guideBox) return;
 
-      const isEn = currentLang === 'en';
       let html = "";
-      const headerHtml = `
-        <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
-          <span>\${isEn ? '🔬 BEDSIDE CALCULATION GUIDE' : '🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG'}</span>
-        </div>
-      `;
       if (stepNum === 1) {
-        html = headerHtml + (isEn ? `
-          <p>The patient's actual pH is: <strong class="mono text-violet-700 text-xs">\${c.labs.pH.val}</strong>.</p>
-          <p class="mt-1">Compare actual pH with physiological range <strong>7.35 - 7.45</strong>. Check for mixed disorders if pH is normal but pCO₂/HCO₃⁻ are abnormal.</p>
-        ` : `
-          <p>pH thực tế của bệnh nhân là: <strong class="mono text-violet-700 text-xs">\${c.labs.pH.val}</strong>.</p>
+        html = `
+          <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+            <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+          </div>
+          <p>pH thực tế của bệnh nhân là: <strong class="mono text-violet-700 text-xs">${c.labs.pH.val}</strong>.</p>
           <p class="mt-1">So sánh pH thực tế với ngưỡng sinh lý <strong>7.35 - 7.45</strong>. Lưu ý kiểm tra rối loạn hỗn hợp nếu pH bình thường nhưng pCO₂/HCO₃⁻ bất thường.</p>
-        `);
+        `;
       } else if (stepNum === 2) {
-        html = headerHtml + (isEn ? `
-          <p>Current case parameters: <strong class="mono text-violet-700 text-xs">pCO₂ = \${c.labs.pCO2.val} mmHg</strong> and <strong class="mono text-violet-700 text-xs">HCO₃⁻ = \${c.labs.hco3.val} mEq/L</strong>.</p>
-          <p class="mt-1">Apply ROME rule (Respiratory Opposite, Metabolic Equal) to correlate pH deviation direction.</p>
-        ` : `
-          <p>Dữ liệu của ca hiện tại: <strong class="mono text-violet-700 text-xs">pCO₂ = \${c.labs.pCO2.val} mmHg</strong> và <strong class="mono text-violet-700 text-xs">HCO₃⁻ = \${c.labs.hco3.val} mEq/L</strong>.</p>
+        html = `
+          <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+            <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+          </div>
+          <p>Dữ liệu của ca hiện tại: <strong class="mono text-violet-700 text-xs">pCO₂ = ${c.labs.pCO2.val} mmHg</strong> và <strong class="mono text-violet-700 text-xs">HCO₃⁻ = ${c.labs.hco3.val} mEq/L</strong>.</p>
           <p class="mt-1">Áp dụng nguyên tắc ROME (Hô hấp Đối nghịch, Chuyển hóa Đồng thuận) để đối chiếu hướng lệch của pH.</p>
-        `);
+        `;
       } else if (stepNum === 3) {
         const correctS2 = c.answers.s2;
         const pco2Val = parseFloat(c.labs.pCO2.val);
@@ -5184,108 +4533,87 @@
           // Metabolic Acidosis
           const expMin = (1.5 * hco3Val + 6).toFixed(1);
           const expMax = (1.5 * hco3Val + 10).toFixed(1);
-          html = headerHtml + (isEn ? `
-            <p>Patient has metabolic acidosis. Use Winter's formula to calculate expected pCO₂:</p>
-            <div class="bg-violet-50 p-1.5 rounded border border-violet-100 my-1 font-semibold text-center mono text-violet-700 text-[11px]">
-              Expected pCO₂ range = [(1.5 * HCO3) + 6] to [(1.5 * HCO3) + 10] mmHg
+          html = `
+            <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+              <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
             </div>
-            <p>Calculation for this case:</p>
-            <ul class="list-disc pl-4 mt-0.5 space-y-0.5 text-slate-600 text-[10.5px] mono">
-              <li>Expected pCO₂ = [(1.5 * \${hco3Val}) + 6] to [(1.5 * \${hco3Val}) + 10] mmHg = <strong>\${expMin} to \${expMax} mmHg</strong></li>
-              <li>Actual pCO₂: <strong>\${pco2Val} mmHg</strong></li>
-            </ul>
-          ` : `
             <p>Bệnh nhân bị toan chuyển hóa. Sử dụng công thức Winter's tính pCO₂ mong đợi:</p>
             <div class="bg-violet-50 p-1.5 rounded border border-violet-100 my-1 font-semibold text-center mono text-violet-700 text-[11px]">
               Expected pCO₂ range = [(1.5 * HCO3) + 6] to [(1.5 * HCO3) + 10] mmHg
             </div>
             <p>Tính toán cho ca này:</p>
             <ul class="list-disc pl-4 mt-0.5 space-y-0.5 text-slate-600 text-[10.5px] mono">
-              <li>Expected pCO₂ = [(1.5 * \${hco3Val}) + 6] to [(1.5 * \${hco3Val}) + 10] mmHg = <strong>\${expMin} to \${expMax} mmHg</strong></li>
-              <li>pCO₂ thực tế: <strong>\${pco2Val} mmHg</strong></li>
+              <li>Expected pCO₂ = [(1.5 * ${hco3Val}) + 6] to [(1.5 * ${hco3Val}) + 10] mmHg = <strong>${expMin} to ${expMax} mmHg</strong></li>
+              <li>pCO₂ thực tế: <strong>${pco2Val} mmHg</strong></li>
             </ul>
-          `);
+          `;
         } else if (c.category === "Respiratory") {
           // Respiratory Acidosis or Alkalosis
           if (correctS2 === "resp_acid" || pco2Val > 40) {
             const deltaPco2 = pco2Val - 40;
             const expAcute = (24 + 1 * (deltaPco2 / 10)).toFixed(1);
             const expChronic = (24 + 3.5 * (deltaPco2 / 10)).toFixed(1);
-            html = headerHtml + (isEn ? `
-              <p>Patient has respiratory acidosis. Evaluate renal compensation to guide acute vs chronic (ΔpCO₂ = \${pco2Val} - 40 = \${deltaPco2.toFixed(1)}):</p>
+            html = `
+              <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+                <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+              </div>
+              <p>Bệnh nhân bị toan hô hấp. Xem xét bù trừ thận để định hướng cấp/mạn (ΔpCO₂ = ${pco2Val} - 40 = ${deltaPco2.toFixed(1)}):</p>
               <ul class="list-disc pl-4 my-1 space-y-0.5 text-slate-600 text-[10.5px] mono">
-                <li>Expected acute HCO₃⁻ (increase 1 mEq/L per 10 pCO₂): <strong>\${expAcute} mEq/L</strong></li>
-                <li>Expected chronic HCO₃⁻ (increase 3.5 mEq/L per 10 pCO₂): <strong>\${expChronic} mEq/L</strong></li>
-                <li>Actual HCO₃⁻: <strong>\${hco3Val} mEq/L</strong></li>
+                <li>Dự kiến HCO₃⁻ cấp tính (tăng 1 mEq/L cho mỗi 10 pCO₂): <strong>${expAcute} mEq/L</strong></li>
+                <li>Dự kiến HCO₃⁻ mạn tính (tăng 3.5 mEq/L cho mỗi 10 pCO₂): <strong>${expChronic} mEq/L</strong></li>
+                <li>HCO₃⁻ thực tế: <strong>${hco3Val} mEq/L</strong></li>
               </ul>
-            ` : `
-              <p>Bệnh nhân bị toan hô hấp. Xem xét bù trừ thận để định hướng cấp/mạn (ΔpCO₂ = \${pco2Val} - 40 = \${deltaPco2.toFixed(1)}):</p>
-              <ul class="list-disc pl-4 my-1 space-y-0.5 text-slate-600 text-[10.5px] mono">
-                <li>Dự kiến HCO₃⁻ cấp tính (tăng 1 mEq/L cho mỗi 10 pCO₂): <strong>\${expAcute} mEq/L</strong></li>
-                <li>Dự kiến HCO₃⁻ mạn tính (tăng 3.5 mEq/L cho mỗi 10 pCO₂): <strong>\${expChronic} mEq/L</strong></li>
-                <li>HCO₃⁻ thực tế: <strong>\${hco3Val} mEq/L</strong></li>
-              </ul>
-            `);
+            `;
           } else {
             const deltaPco2 = 40 - pco2Val;
             const expAcute = (24 - 2 * (deltaPco2 / 10)).toFixed(1);
             const expChronic = (24 - 5 * (deltaPco2 / 10)).toFixed(1);
-            html = headerHtml + (isEn ? `
-              <p>Patient has respiratory alkalosis. Evaluate renal bicarbonate excretion (ΔpCO₂ = 40 - \${pco2Val} = \${deltaPco2.toFixed(1)}):</p>
+            html = `
+              <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+                <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+              </div>
+              <p>Bệnh nhân bị kiềm hô hấp. Đánh giá cơ chế bài tiết Bicarbonate ở thận (ΔpCO₂ = 40 - ${pco2Val} = ${deltaPco2.toFixed(1)}):</p>
               <ul class="list-disc pl-4 my-1 space-y-0.5 text-slate-600 text-[10.5px] mono">
-                <li>Expected acute HCO₃⁻ (decrease 2 mEq/L per 10 pCO₂): <strong>\${expAcute} mEq/L</strong></li>
-                <li>Expected chronic HCO₃⁻ (decrease 5 mEq/L per 10 pCO₂): <strong>\${expChronic} mEq/L</strong></li>
-                <li>Actual HCO₃⁻: <strong>\${hco3Val} mEq/L</strong></li>
+                <li>Dự kiến HCO₃⁻ cấp tính (giảm 2 mEq/L cho mỗi 10 pCO₂): <strong>${expAcute} mEq/L</strong></li>
+                <li>Dự kiến HCO₃⁻ mạn tính (giảm 5 mEq/L cho mỗi 10 pCO₂): <strong>${expChronic} mEq/L</strong></li>
+                <li>HCO₃⁻ thực tế: <strong>${hco3Val} mEq/L</strong></li>
               </ul>
-            ` : `
-              <p>Bệnh nhân bị kiềm hô hấp. Đánh giá cơ chế bài tiết Bicarbonate ở thận (ΔpCO₂ = 40 - \${pco2Val} = \${deltaPco2.toFixed(1)}):</p>
-              <ul class="list-disc pl-4 my-1 space-y-0.5 text-slate-600 text-[10.5px] mono">
-                <li>Dự kiến HCO₃⁻ cấp tính (giảm 2 mEq/L cho mỗi 10 pCO₂): <strong>\${expAcute} mEq/L</strong></li>
-                <li>Dự kiến HCO₃⁻ mạn tính (giảm 5 mEq/L cho mỗi 10 pCO₂): <strong>\${expChronic} mEq/L</strong></li>
-                <li>HCO₃⁻ thực tế: <strong>\${hco3Val} mEq/L</strong></li>
-              </ul>
-            `);
+            `;
           }
         } else if (c.category === "Mixed_Triple") {
-          html = headerHtml + (isEn ? `
-            <p>Patient has a <strong>complex mixed / triple disorder</strong>.</p>
-            <p class="mt-1 text-slate-500 text-[10.5px]">Presence of multiple primary acid-base disorders simultaneously (Metabolic acidosis with metabolic alkalosis and respiratory disorder). Overlapping compensation mechanisms.</p>
-          ` : `
+          html = `
+            <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+              <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+            </div>
             <p>Bệnh nhân bị <strong>rối loạn hỗn hợp phức tạp / tam trùng</strong>.</p>
             <p class="mt-1 text-slate-500 text-[10.5px]">Có sự hiện diện của nhiều rối loạn kiềm toan nguyên phát cùng lúc (Toan chuyển hóa kèm Kiềm chuyển hóa và rối loạn hô hấp). Cơ chế bù trừ chồng chéo.</p>
-          `);
+          `;
         } else {
           if (correctS2 === "meta_alk") {
             const expPco2 = 0.7 * (hco3Val - 24) + 40;
             const expMin = (expPco2 - 2).toFixed(1);
             const expMax = (expPco2 + 2).toFixed(1);
-            html = headerHtml + (isEn ? `
-              <p>Patient has metabolic alkalosis. Evaluate compensatory hypoventilation:</p>
-              <div class="bg-violet-50 p-1.5 rounded border border-violet-100 my-1 font-semibold text-center mono text-violet-700 text-[11px]">
-                Expected pCO₂ = [0.7 * (HCO3 - 24) + 40] ± 2 mmHg
+            html = `
+              <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+                <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
               </div>
-              <p>Calculation for this case:</p>
-              <ul class="list-disc pl-4 mt-0.5 space-y-0.5 text-slate-600 text-[10.5px] mono">
-                <li>Expected pCO₂ = [0.7 * (\${hco3Val} - 24) + 40] ± 2 = <strong>\${expMin} to \${expMax} mmHg</strong></li>
-                <li>Actual pCO₂: <strong>\${pco2Val} mmHg</strong></li>
-              </ul>
-            ` : `
               <p>Bệnh nhân bị kiềm chuyển hóa. Đánh giá giảm thông khí bù trừ:</p>
               <div class="bg-violet-50 p-1.5 rounded border border-violet-100 my-1 font-semibold text-center mono text-violet-700 text-[11px]">
                 Expected pCO₂ = [0.7 * (HCO3 - 24) + 40] ± 2 mmHg
               </div>
               <p>Tính toán cho ca này:</p>
               <ul class="list-disc pl-4 mt-0.5 space-y-0.5 text-slate-600 text-[10.5px] mono">
-                <li>Expected pCO₂ = [0.7 * (\${hco3Val} - 24) + 40] ± 2 = <strong>\${expMin} to \${expMax} mmHg</strong></li>
-                <li>pCO₂ thực tế: <strong>\${pco2Val} mmHg</strong></li>
+                <li>Expected pCO₂ = [0.7 * (${hco3Val} - 24) + 40] ± 2 = <strong>${expMin} to ${expMax} mmHg</strong></li>
+                <li>pCO₂ thực tế: <strong>${pco2Val} mmHg</strong></li>
               </ul>
-            `);
+            `;
           } else {
-            html = headerHtml + (isEn ? `
-              <p>Primary disorder. Calculate compensation based on indexes.</p>
-            ` : `
+            html = `
+              <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+                <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+              </div>
               <p>Rối loạn cơ bản. Hãy tính toán bù trừ theo chỉ số.</p>
-            `);
+            `;
           }
         }
       } else if (stepNum === 4) {
@@ -5298,35 +4626,28 @@
         const correctedAG = ag + 0.25 * (40 - albumin);
         
         if (c.category === "Metabolic_Normal_AG") {
-          html = headerHtml + (isEn ? `
-            <p>Patient belongs to the <strong>Normal Anion Gap Metabolic Acidosis (NAGMA)</strong> group:</p>
-            <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1.5">
-              <li>AG = Na - (Cl + HCO3) = \${naVal} - (\${clVal} + \${hco3Val}) = <strong>\${ag.toFixed(1)} mEq/L</strong> (Normal ≤ 12)</li>
-            </ul>
-            <p class="mt-1 text-slate-600">For NAGMA, focus on analyzing <strong>Urinary Anion Gap (UAG)</strong> to determine whether the mechanism of base loss is renal (positive UAG) or gastrointestinal (negative UAG).</p>
-          ` : `
+          html = `
+            <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+              <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+            </div>
             <p>Bệnh nhân thuộc nhóm <strong>Toan chuyển hóa Anion Gap bình thường (NAGMA)</strong>:</p>
             <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1.5">
-              <li>AG = Na - (Cl + HCO3) = \${naVal} - (\${clVal} + \${hco3Val}) = <strong>\${ag.toFixed(1)} mEq/L</strong> (Bình thường ≤ 12)</li>
+              <li>AG = Na - (Cl + HCO3) = ${naVal} - (${clVal} + ${hco3Val}) = <strong>${ag.toFixed(1)} mEq/L</strong> (Bình thường ≤ 12)</li>
             </ul>
             <p class="mt-1 text-slate-600">Đối với NAGMA, hãy tập trung phân tích <strong>Urinary Anion Gap (UAG)</strong> để xác định cơ chế mất kiềm là tại thận (UAG dương) hay tại đường tiêu hóa (UAG âm).</p>
-          `);
+          `;
         } else {
-          html = headerHtml + (isEn ? `
-            <p>Automated calculation of Anion Gap (AG) and corrected Anion Gap (Corrected AG):</p>
-            <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1.5">
-              <li>AG = Na - (Cl + HCO3) = \${naVal} - (\${clVal} + \${hco3Val}) = <strong>\${ag.toFixed(1)} mEq/L</strong></li>
-              <li>Corrected AG = AG + 0.25 * (40 - Albumin) = \${ag.toFixed(1)} + 0.25 * (40 - \${albumin}) = <strong>\${correctedAG.toFixed(1)} mEq/L</strong></li>
-            </ul>
-            <p class="mt-1 font-semibold text-slate-700">=> Corrected AG: \${correctedAG > 12 ? '🔴 ELEVATED (&gt; 12)' : '🟢 NORMAL (≤ 12)'}</p>
-          ` : `
+          html = `
+            <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+              <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+            </div>
             <p>Tự động tính toán Anion Gap (AG) và Anion Gap hiệu chỉnh (Corrected AG):</p>
             <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1.5">
-              <li>AG = Na - (Cl + HCO3) = \${naVal} - (\${clVal} + \${hco3Val}) = <strong>\${ag.toFixed(1)} mEq/L</strong></li>
-              <li>Corrected AG = AG + 0.25 * (40 - Albumin) = \${ag.toFixed(1)} + 0.25 * (40 - \${albumin}) = <strong>\${correctedAG.toFixed(1)} mEq/L</strong></li>
+              <li>AG = Na - (Cl + HCO3) = ${naVal} - (${clVal} + ${hco3Val}) = <strong>${ag.toFixed(1)} mEq/L</strong></li>
+              <li>Corrected AG = AG + 0.25 * (40 - Albumin) = ${ag.toFixed(1)} + 0.25 * (40 - ${albumin}) = <strong>${correctedAG.toFixed(1)} mEq/L</strong></li>
             </ul>
-            <p class="mt-1 font-semibold text-slate-700">=> AG hiệu chỉnh: \${correctedAG > 12 ? '🔴 TĂNG (&gt; 12)' : '🟢 BÌNH THƯỜNG (≤ 12)'}</p>
-          `);
+            <p class="mt-1 font-semibold text-slate-700">=> AG hiệu chỉnh: ${correctedAG > 12 ? '🔴 TĂNG (&gt; 12)' : '🟢 BÌNH THƯỜNG (≤ 12)'}</p>
+          `;
         }
       } else if (stepNum === 5) {
         const naVal = parseFloat(c.labs.na.val);
@@ -5338,50 +4659,33 @@
         const correctedAG = ag + 0.25 * (40 - albumin);
         
         if (c.id === 35) {
-          html = headerHtml + (isEn ? `
-            <p>Advanced analysis for Metabolic Alkalosis: Use <strong>Urinary Chloride (U-Cl)</strong> to classify:</p>
-            <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1.5">
-              <li>Patient's actual U-Cl: <strong>\${c.labs.uCl.val} mEq/L</strong></li>
-              <li>U-Cl &lt; 10 mEq/L: Chloride-responsive metabolic alkalosis (IV NaCl 0.9% indicated).</li>
-              <li>U-Cl &gt; 20 mEq/L: Chloride-resistant metabolic alkalosis (Due to hyperaldosteronism / adrenal adenoma).</li>
-            </ul>
-            <p class="mt-1 font-semibold text-slate-700">=> Assessment: Chloride-responsive metabolic alkalosis due to diuretic overuse causing volume depletion.</p>
-          ` : `
+          html = `
+            <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+              <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+            </div>
             <p>Phân tích nâng cao cho Kiềm chuyển hóa: Sử dụng <strong>Clo đồ niệu (U-Cl)</strong> để phân loại:</p>
             <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1.5">
-              <li>U-Cl thực tế của bệnh nhân: <strong>\${c.labs.uCl.val} mEq/L</strong></li>
+              <li>U-Cl thực tế của bệnh nhân: <strong>${c.labs.uCl.val} mEq/L</strong></li>
               <li>U-Cl &lt; 10 mEq/L: Kiềm chuyển hóa đáp ứng với Clo (Chỉ định truyền NaCl 0.9%).</li>
               <li>U-Cl &gt; 20 mEq/L: Kiềm chuyển hóa kháng Clo (Do cường Aldosterone / u vỏ thượng thận).</li>
             </ul>
             <p class="mt-1 font-semibold text-slate-700">=> Đánh giá: Kiềm chuyển hóa đáp ứng Clo do lạm dụng lợi tiểu gây mất dịch.</p>
-          `);
+          `;
         } else if (correctedAG > 12) {
           const deltaAg = correctedAG - 12;
           const deltaHco3 = 24 - hco3Val;
           const ratio = deltaHco3 !== 0 ? (deltaAg / deltaHco3) : 0;
-          html = headerHtml + (isEn ? `
-            <p>Calculate Delta Ratio (ΔAG / ΔHCO₃⁻) when corrected AG is elevated:</p>
-            <div class="bg-violet-50 p-1.5 rounded border border-violet-100 my-1 font-semibold text-center mono text-violet-700 text-xs">
-              Ratio = (Corrected AG - 12) / (24 - HCO₃⁻)
+          html = `
+            <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+              <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
             </div>
-            <p>Calculation for this case:</p>
-            <ul class="list-disc pl-4 mt-0.5 space-y-0.5 text-slate-600 text-[10.5px] mono">
-              <li>Ratio = (\${correctedAG.toFixed(1)} - 12) / (24 - \${hco3Val}) = <strong>\${ratio.toFixed(2)}</strong></li>
-            </ul>
-            <p class="mt-1 text-[10.5px] text-slate-500">Clinical correlation:</p>
-            <ul class="list-disc pl-4 text-slate-500 text-[10px]">
-              <li>&lt; 0.4: Concomitant NAGMA (bicarbonate loss).</li>
-              <li>1.0 - 2.0: Pure High Anion Gap Metabolic Acidosis.</li>
-              <li>&gt; 2.0: Concomitant Metabolic Alkalosis.</li>
-            </ul>
-          ` : `
             <p>Tính tỷ lệ Delta Ratio (ΔAG / ΔHCO₃⁻) khi AG hiệu chỉnh tăng:</p>
             <div class="bg-violet-50 p-1.5 rounded border border-violet-100 my-1 font-semibold text-center mono text-violet-700 text-xs">
               Ratio = (Corrected AG - 12) / (24 - HCO₃⁻)
             </div>
             <p>Tính toán cho ca này:</p>
             <ul class="list-disc pl-4 mt-0.5 space-y-0.5 text-slate-600 text-[10.5px] mono">
-              <li>Ratio = (\${correctedAG.toFixed(1)} - 12) / (24 - \${hco3Val}) = <strong>\${ratio.toFixed(2)}</strong></li>
+              <li>Ratio = (${correctedAG.toFixed(1)} - 12) / (24 - ${hco3Val}) = <strong>${ratio.toFixed(2)}</strong></li>
             </ul>
             <p class="mt-1 text-[10.5px] text-slate-500">Đối chiếu lâm sàng:</p>
             <ul class="list-disc pl-4 text-slate-500 text-[10px]">
@@ -5389,29 +4693,25 @@
               <li>1.0 - 2.0: Toan chuyển hóa tăng AG đơn thuần.</li>
               <li>&gt; 2.0: Kiềm chuyển hóa đi kèm.</li>
             </ul>
-          `);
+          `;
         } else {
-          html = headerHtml + (isEn ? `
-            <p>Corrected Anion Gap is normal (\${correctedAG.toFixed(1)} ≤ 12). Delta Ratio is not applicable (Select: Not Applicable).</p>
-          ` : `
-            <p>Anion Gap hiệu chỉnh bình thường (\${correctedAG.toFixed(1)} ≤ 12). Không áp dụng tính Delta Ratio (Chọn: Không áp dụng).</p>
-          `);
+          html = `
+            <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+              <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+            </div>
+            <p>Anion Gap hiệu chỉnh bình thường (${correctedAG.toFixed(1)} ≤ 12). Không áp dụng tính Delta Ratio (Chọn: Không áp dụng).</p>
+          `;
         }
       } else if (stepNum === 6) {
         const po2Val = parseFloat(c.labs.pO2.val);
-        const fio2Val = parseFloat(c.vitals.find(v => v.label === "FiO₂" || v.label === "FiO₂").val) || 21;
+        const fio2Val = parseFloat(c.vitals.find(v => v.label === "FiO₂").val) || 21;
         const pfRatio = po2Val / (fio2Val / 100);
         
         if (c.id === 31) {
-          html = headerHtml + (isEn ? `
-            <p>Evaluate gas exchange efficiency:</p>
-            <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1">
-              <li>SpO₂ measured on patient's fingertip: <strong>97%</strong></li>
-              <li>Actual measured PaO₂ on results: <strong>40 mmHg</strong></li>
-              <li>Actual SaO₂ on results: <strong>72%</strong></li>
-            </ul>
-            <p class="text-rose-600 font-bold mt-1 text-[10.5px]">This severe discrepancy signals that the sample was accidentally drawn from a vein!</p>
-          ` : `
+          html = `
+            <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+              <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+            </div>
             <p>Đánh giá hiệu quả trao đổi khí:</p>
             <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1">
               <li>SpO₂ đo trên đầu ngón tay bệnh nhân: <strong>97%</strong></li>
@@ -5419,63 +4719,50 @@
               <li>SaO₂ thực tế trên kết quả: <strong>72%</strong></li>
             </ul>
             <p class="text-rose-600 font-bold mt-1 text-[10.5px]">Sự chênh lệch nghiêm trọng này báo hiệu mẫu máu bị rút nhầm từ tĩnh mạch!</p>
-          `);
+          `;
         } else if (c.id === 32) {
-          html = headerHtml + (isEn ? `
-            <p>Evaluate gas exchange efficiency:</p>
-            <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1">
-              <li>Patient is breathing room air (FiO₂ = 21%)</li>
-              <li>Actual measured PaO₂: <strong>145 mmHg</strong></li>
-            </ul>
-            <p class="text-rose-600 font-bold mt-1 text-[10.5px]">Alveolar oxygen partial pressure on room air is at most ~100 mmHg. A PaO₂ of 145 mmHg indicates the sample was contaminated with air bubbles diffusing oxygen in!</p>
-          ` : `
+          html = `
+            <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+              <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+            </div>
             <p>Đánh giá hiệu quả trao đổi khí:</p>
             <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1">
               <li>Bệnh nhân thở khí trời (FiO₂ = 21%)</li>
               <li>PaO₂ thực tế đo được: <strong>145 mmHg</strong></li>
             </ul>
             <p class="text-rose-600 font-bold mt-1 text-[10.5px]">Áp lực riêng phần oxy phế nang ở khí trời tối đa là ~100 mmHg. PaO₂ vọt lên 145 mmHg chứng tỏ mẫu bị lẫn bọt khí khuếch tán oxy vào!</p>
-          `);
+          `;
         } else {
-          html = headerHtml + (isEn ? `
-            <p>Calculate PaO₂/FiO₂ ratio (P/F Ratio) to grade acute respiratory failure:</p>
-            <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1">
-              <li>PaO₂ = <strong>\${po2Val} mmHg</strong>, FiO₂ = <strong>\${fio2Val}% (or \${(fio2Val/100).toFixed(2)})</strong></li>
-              <li>P/F Ratio = \${po2Val} / \${(fio2Val/100).toFixed(2)} = <strong>\${pfRatio.toFixed(0)} mmHg</strong></li>
-            </ul>
-            <p class="text-[10px] text-slate-500">ARDS Classification (Berlin Criteria):</p>
-            <ul class="list-disc pl-4 text-slate-500 text-[9.5px]">
-              <li>P/F &gt; 300: Normal / Mild Hypoxemia</li>
-              <li>P/F 200 - 300: Mild ARDS</li>
-              <li>P/F 100 - 200: Moderate ARDS</li>
-              <li>P/F &lt; 100: Severe ARDS</li>
-            </ul>
-          ` : `
-            <p>Tính tỷ số PaO₂/FiO₂ (P/F Ratio) để phân mức suy hô hấp cấp:</p>
-            <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1">
-              <li>PaO₂ = <strong>\${po2Val} mmHg</strong>, FiO₂ = <strong>\${fio2Val}% (hay \${(fio2Val/100).toFixed(2)})</strong></li>
-              <li>P/F Ratio = \${po2Val} / \${(fio2Val/100).toFixed(2)} = <strong>\${pfRatio.toFixed(0)} mmHg</strong></li>
-            </ul>
-            <p class="text-[10px] text-slate-500">Phân loại ARDS (Tiêu chuẩn Berlin):</p>
-            <ul class="list-disc pl-4 text-slate-500 text-[9.5px]">
-              <li>P/F &gt; 300: Bình thường / Thiếu oxy nhẹ</li>
-              <li>P/F 200 - 300: Mild ARDS</li>
-              <li>P/F 100 - 200: Moderate ARDS</li>
-              <li>P/F &lt; 100: Severe ARDS</li>
-            </ul>
-          `);
-        }
+          html = `
+            <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+            <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+          </div>
+          <p>Tính tỷ số PaO₂/FiO₂ (P/F Ratio) để phân mức suy hô hấp cấp:</p>
+          <ul class="list-disc pl-4 space-y-0.5 text-slate-600 text-[10.5px] mono mb-1">
+            <li>PaO₂ = <strong>${po2Val} mmHg</strong>, FiO₂ = <strong>${fio2Val}% (hay ${(fio2Val/100).toFixed(2)})</strong></li>
+            <li>P/F Ratio = ${po2Val} / ${(fio2Val/100).toFixed(2)} = <strong>${pfRatio.toFixed(0)} mmHg</strong></li>
+          </ul>
+          <p class="text-[10px] text-slate-500">Phân loại ARDS (Tiêu chuẩn Berlin):</p>
+          <ul class="list-disc pl-4 text-slate-500 text-[9.5px]">
+            <li>P/F &gt; 300: Bình thường / Thiếu oxy nhẹ</li>
+            <li>P/F 200 - 300: Mild ARDS</li>
+            <li>P/F 100 - 200: Moderate ARDS</li>
+            <li>P/F &lt; 100: Severe ARDS</li>
+          </ul>
+        `;
       }
-      guideBox.innerHTML = html;
     }
+    guideBox.innerHTML = html;
+  }
 
     function finalizeAbgCase() {
       const c = CASES_ABG[currentAbgCaseIdx];
+      
       let score = 0;
       for (let i = 1; i <= 6; i++) {
         if (abgAnswers['s' + i] === c.answers['s' + i]) score++;
       }
-
+      
       completedCasesScores.abg[currentAbgCaseIdx] = score;
       localStorage.setItem('completedCasesScores', JSON.stringify(completedCasesScores));
       populateCaseSelector();
@@ -5484,34 +4771,24 @@
       const scoreDisplay = document.getElementById('abgScoreDisplay');
       const scoreCommentary = document.getElementById('abgScoreCommentary');
 
-      const isEn = currentLang === 'en';
-      scoreDisplay.textContent = `\${score} / 6 \${isEn ? 'pts' : 'điểm'}`;
-
+      scoreDisplay.textContent = `${score} / 6 điểm`;
       if (score === 6) {
         scoreCard.className = "mb-3 rounded-lg p-2.5 border border-emerald-250 bg-emerald-50 text-center";
         scoreDisplay.className = "text-lg font-black text-emerald-700";
-        scoreCommentary.textContent = isEn ? "🏆 Perfect analysis! You are a blood gas expert." : "🏆 Phân tích khí máu tuyệt vời! Bạn hoàn toàn nắm rõ sinh lý bệnh học.";
-      } else if (score >= 3) {
+        scoreCommentary.textContent = "🏆 Chẩn đoán hoàn hảo! Bạn có tư duy lâm sàng xuất sắc.";
+      } else if (score >= 4) {
         scoreCard.className = "mb-3 rounded-lg p-2.5 border border-amber-250 bg-amber-50 text-center";
         scoreDisplay.className = "text-lg font-black text-amber-700";
-        scoreCommentary.textContent = isEn ? "👍 Good job. Double check the explanations below to refine your knowledge." : "👍 Kết quả khá tốt. Hãy đối chiếu các bước sai với hướng dẫn chi tiết.";
+        scoreCommentary.textContent = "👍 Khá tốt. Hãy xem lại các bước chưa chính xác.";
       } else {
         scoreCard.className = "mb-3 rounded-lg p-2.5 border border-rose-250 bg-rose-50 text-center";
         scoreDisplay.className = "text-lg font-black text-rose-700";
-        scoreCommentary.textContent = isEn ? "⚠️ Review the expert physiological mechanisms below carefully." : "⚠️ Điểm số hơi thấp. Hãy đọc kỹ phần lý giải cơ chế ở dưới nhé.";
+        scoreCommentary.textContent = "⚠️ Vui lòng xem kỹ phần giải thích sinh lý bệnh dưới đây.";
       }
 
       const bContainer = document.getElementById('abgBreakdownContainer');
       bContainer.innerHTML = '';
-      
-      const stepLabels = isEn ? {
-        s1: { title: "Step 1: Blood pH", optMap: { acidemia: "Acidemia (pH < 7.35)", normal: "Normal (7.35 - 7.45)", alkalemia: "Alkalemia (pH > 7.45)" } },
-        s2: { title: "Step 2: Primary Disorder", optMap: { resp_acid: "Respiratory Acidosis", meta_acid: "Metabolic Acidosis", resp_alk: "Respiratory Alkalosis", meta_alk: "Metabolic Alkalosis", mixed: "Mixed Disorder" } },
-        s3: { title: "Step 3: Compensation", optMap: { uncompensated: "Uncompensated/Acute", partial: "Partially compensated", full: "Fully compensated", mixed: "Complex Mixed" } },
-        s4: { title: "Step 4: Corrected Anion Gap", optMap: { ag_normal: "Normal Anion Gap (≤ 12)", ag_elevated: "Elevated Anion Gap (> 12)" } },
-        s5: { title: "Step 5: Delta Ratio", optMap: { delta_na: "Not Applicable", delta_under_04: "Delta < 0.4", delta_pure_1_2: "Delta 1.0 - 2.0", delta_over_2: "Delta > 2.0", alk_cl_responsive: "Cl-responsive alkalosis (U-Cl < 10)", alk_cl_resistant: "Cl-resistant alkalosis (U-Cl > 20)" } },
-        s6: { title: "Step 6: Oxygenation (P/F)", optMap: { oxy_normal: "Normal Gas Exchange", ards_mild: "Mild ARDS (P/F 200-300)", ards_mod: "Moderate ARDS (P/F 100-200)", ards_severe: "Severe ARDS (P/F < 100)", venous_artifact: "Venous blood contamination", air_bubble_artifact: "Air bubble contamination artifact" } }
-      } : {
+      const stepLabels = {
         s1: { title: "Bước 1: pH máu", optMap: { acidemia: "Toan máu (pH < 7.35)", normal: "Bình thường (7.35 - 7.45)", alkalemia: "Kiềm máu (pH > 7.45)" } },
         s2: { title: "Bước 2: Rối loạn nguyên phát", optMap: { resp_acid: "Toan hô hấp", meta_acid: "Toan chuyển hóa", resp_alk: "Kiềm hô hấp", meta_alk: "Kiềm chuyển hóa", mixed: "Hỗn hợp" } },
         s3: { title: "Bước 3: Đáp ứng bù trừ", optMap: { uncompensated: "Chưa bù/Cấp", partial: "Bù một phần", full: "Bù hoàn toàn", mixed: "Hỗn hợp phức tạp" } },
@@ -5525,40 +4802,39 @@
         const userVal = abgAnswers[key];
         const correctVal = c.answers[key];
         const isCorrect = userVal === correctVal;
-        const userLabel = stepLabels[key].optMap[userVal] || (isEn ? "Not selected" : "Chưa chọn");
+        const userLabel = stepLabels[key].optMap[userVal] || "Chưa chọn";
         const correctLabel = stepLabels[key].optMap[correctVal];
 
         const div = document.createElement('div');
         div.className = 'flex items-center justify-between border-b border-slate-100 pb-1 last:border-0 last:pb-0';
         div.innerHTML = `
           <div>
-            <span class="font-bold text-slate-700">\${stepLabels[key].title}:</span>
-            <span class="text-slate-500 text-[11px]">\${userLabel}</span>
+            <span class="font-bold text-slate-700">${stepLabels[key].title}:</span>
+            <span class="text-slate-500 text-[11px]">${userLabel}</span>
           </div>
           <div class="font-bold text-[10px]">
-            \${isCorrect ? 
-              `<span class="text-emerald-600 bg-emerald-50 px-1 py-0.2 rounded border border-emerald-100">\${isEn ? 'Correct' : 'Đúng'} (✅)</span>` : 
-              `<span class="text-rose-600 bg-rose-50 px-1 py-0.2 rounded border border-rose-100">\${isEn ? 'Incorrect' : 'Sai'} (❌ \${isEn ? 'Correct:' : 'Đúng:'} \${correctLabel})</span>`
+            ${isCorrect ? 
+              `<span class="text-emerald-600 bg-emerald-50 px-1 py-0.2 rounded border border-emerald-100">Đúng (✅)</span>` : 
+              `<span class="text-rose-600 bg-rose-50 px-1 py-0.2 rounded border border-rose-100">Sai (❌ Đúng: ${correctLabel})</span>`
             }
           </div>
         `;
         bContainer.appendChild(div);
       }
 
-      document.getElementById('abgExpertDiagnosis').textContent = isEn ? (c.diagnosis_en || translateText(c.diagnosis)) : c.diagnosis;
+      document.getElementById('abgExpertDiagnosis').textContent = c.diagnosis;
       
       const mContainer = document.getElementById('abgExpertManagement');
       mContainer.innerHTML = '';
-      const managementList = isEn ? (c.management_en || c.management.map(translateText)) : c.management;
-      managementList.forEach(m => {
+      c.management.forEach(m => {
         const div = document.createElement('div');
         div.className = 'flex items-start gap-1 leading-normal mb-1';
-        div.innerHTML = `<span class="text-violet-600 font-extrabold">•</span><p>\${m}</p>`;
+        div.innerHTML = `<span class="text-violet-600 font-extrabold">•</span><p>${m}</p>`;
         mContainer.appendChild(div);
       });
 
       document.getElementById('abgActionBtn').disabled = currentAbgCaseIdx === CASES_ABG.length - 1;
-      document.getElementById('abgActionBtnText').textContent = isEn ? "Next Clinical Case →" : "Luyện tập ca tiếp theo →";
+      document.getElementById('abgActionBtnText').textContent = "Luyện tập ca tiếp theo →";
       document.getElementById('abgActionBtn').onclick = () => {
         if (currentAbgCaseIdx < CASES_ABG.length - 1) {
           loadAbgCase(currentAbgCaseIdx + 1);
@@ -5646,13 +4922,12 @@
         low: 'text-red-500 font-bold bg-red-50 border-red-100',
         normal: 'text-slate-700 bg-slate-50 border-slate-100'
       };
-      const localized = getLocalizedVitals(vitals, currentLang);
-      localized.forEach(v => {
+      vitals.forEach(v => {
         const div = document.createElement('div');
-        div.className = `border rounded p-1.5 text-center flex flex-col justify-center \${statusColors[v.status] || statusColors.normal}`;
+        div.className = `border rounded p-1.5 text-center flex flex-col justify-center ${statusColors[v.status] || statusColors.normal}`;
         div.innerHTML = `
-          <p class="text-[9px] text-slate-400 font-medium uppercase tracking-tight">\${v.label}</p>
-          <p class="mono text-xs mt-0.5 font-extrabold leading-none">\${v.val}<span class="text-[8px] font-medium ml-0.5">\${v.unit}</span></p>
+          <p class="text-[9px] text-slate-400 font-medium uppercase tracking-tight">${v.label}</p>
+          <p class="mono text-xs mt-0.5 font-extrabold leading-none">${v.val}<span class="text-[8px] font-medium ml-0.5">${v.unit}</span></p>
         `;
         grid.appendChild(div);
       });
@@ -5731,95 +5006,80 @@
 
     function updateEcgSelfCalculatingGuide(stepNum) {
       const c = CASES_ECG[currentEcgCaseIdx];
-      const guideBox = document.getElementById(`ecgGuideBox\${stepNum}`);
+      const guideBox = document.getElementById(`ecgGuideBox${stepNum}`);
       if (!guideBox) return;
 
-      const isEn = currentLang === 'en';
       let html = "";
-      const headerHtml = `
-        <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
-          <span>\${isEn ? '🔬 BEDSIDE CALCULATION GUIDE' : '🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG'}</span>
-        </div>
-      `;
       if (stepNum === 1) {
-        html = headerHtml + (isEn ? `
-          <p>The patient's ventricular rate recorded on the device: <strong class="mono text-violet-700 text-xs">\${c.hr} bpm</strong>.</p>
-          <p class="mt-1">Evaluate bradycardia (&lt;60), normal (60-100), or tachycardia (&gt;100).</p>
-        ` : `
-          <p>Tần số thất của bệnh nhân ghi nhận trên máy: <strong class="mono text-violet-700 text-xs">\${c.hr} lần/phút</strong>.</p>
+        html = `
+          <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+            <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+          </div>
+          <p>Tần số thất của bệnh nhân ghi nhận trên máy: <strong class="mono text-violet-700 text-xs">${c.hr} lần/phút</strong>.</p>
           <p class="mt-1">Đánh giá nhịp chậm (&lt;60), bình thường (60-100), hay nhịp nhanh (&gt;100).</p>
-        `);
+        `;
       } else if (stepNum === 2) {
-        html = headerHtml + (isEn ? `
-          <p>Rhythm description: <em>\${translateText(c.rhythmDetails)}</em></p>
-          <p class="mt-1">Determine if there is a P wave preceding every QRS complex and a constant PR interval.</p>
-        ` : `
-          <p>Mô tả nhịp: <em>\${c.rhythmDetails}</em></p>
+        html = `
+          <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+            <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+          </div>
+          <p>Mô tả nhịp: <em>${c.rhythmDetails}</em></p>
           <p class="mt-1">Xác định xem có sóng P đi trước mỗi phức bộ QRS và khoảng PR cố định không.</p>
-        `);
+        `;
       } else if (stepNum === 3) {
-        html = headerHtml + (isEn ? `
-          <p>Axis description: <em>\${translateText(c.axisDetails)}</em></p>
-          <p class="mt-1">Use Lead I and aVF:</p>
-          <ul class="list-disc pl-4 mt-0.5 text-slate-500 text-[10px] mono">
-            <li>Lead I (+), aVF (+) &rarr; Normal</li>
-            <li>Lead I (+), aVF (-) &rarr; Left Axis Deviation</li>
-            <li>Lead I (-), aVF (+) &rarr; Right Axis Deviation</li>
-            <li>Lead I (-), aVF (-) &rarr; Extreme Axis Deviation</li>
-          </ul>
-        ` : `
-          <p>Mô tả trục: <em>\${c.axisDetails}</em></p>
+        html = `
+          <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+            <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+          </div>
+          <p>Mô tả trục: <em>${c.axisDetails}</em></p>
           <p class="mt-1">Sử dụng Lead I và aVF:</p>
           <ul class="list-disc pl-4 mt-0.5 text-slate-500 text-[10px] mono">
-            <li>Lead I (+) , aVF (+) &rarr; Trung gian</li>
+            <li>Lead I (+), aVF (+) &rarr; Trung gian</li>
             <li>Lead I (+), aVF (-) &rarr; Lệch trái</li>
             <li>Lead I (-), aVF (+) &rarr; Lệch phải</li>
             <li>Lead I (-), aVF (-) &rarr; Trục vô định</li>
           </ul>
-        `);
+        `;
       } else if (stepNum === 4) {
-        html = headerHtml + (isEn ? `
-          <p>Intervals description: <em>\${translateText(c.intervalsDetails)}</em></p>
-          <ul class="list-disc pl-4 mt-1 text-slate-500 text-[10px] mono">
-            <li>Normal PR: 120-200 ms</li>
-            <li>Normal QRS: &lt; 120 ms</li>
-            <li>Normal QTc: &lt; 450 ms</li>
-          </ul>
-        ` : `
-          <p>Mô tả khoảng đo: <em>\${c.intervalsDetails}</em></p>
+        html = `
+          <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+            <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+          </div>
+          <p>Mô tả khoảng đo: <em>${c.intervalsDetails}</em></p>
           <ul class="list-disc pl-4 mt-1 text-slate-500 text-[10px] mono">
             <li>PR bình thường: 120-200 ms</li>
             <li>QRS bình thường: &lt; 120 ms</li>
             <li>QTc bình thường: &lt; 450 ms</li>
           </ul>
-        `);
+        `;
       } else if (stepNum === 5) {
-        html = headerHtml + (isEn ? `
-          <p>Hypertrophy features: <em>\${translateText(c.hypertrophyDetails)}</em></p>
-          <p class="mt-1">Use Sokolow-Lyon criteria: <strong>SV1 + RV5 (or RV6) &gt; 35 mm</strong> to identify left ventricular hypertrophy.</p>
-        ` : `
-          <p>Đặc trưng phì đại: <em>\${c.hypertrophyDetails}</em></p>
+        html = `
+          <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+            <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+          </div>
+          <p>Đặc trưng phì đại: <em>${c.hypertrophyDetails}</em></p>
           <p class="mt-1">Sử dụng tiêu chuẩn Sokolow-Lyon: <strong>SV1 + RV5 (hoặc RV6) &gt; 35 mm</strong> để xác định phì đại thất trái.</p>
-        `);
+        `;
       } else if (stepNum === 6) {
-        html = headerHtml + (isEn ? `
-          <p>Myocardial injury: <em>\${translateText(c.ischemiaDetails)}</em></p>
-          <p class="mt-1">Apply Sgarbossa criteria when LBBB or ventricular pacing is present (concordant ST or discordant ST &gt; 5mm).</p>
-        ` : `
-          <p>Tổn thương cơ tim: <em>\${c.ischemiaDetails}</em></p>
+        html = `
+          <div class="font-bold text-slate-700 mb-1 tracking-tight flex items-center gap-1.5 border-b border-slate-200 pb-0.5">
+            <span>🔬 HƯỚNG DẪN TỰ TÍNH LÂM SÀNG</span>
+          </div>
+          <p>Tổn thương cơ tim: <em>${c.ischemiaDetails}</em></p>
           <p class="mt-1">Áp dụng tiêu chuẩn Sgarbossa khi có LBBB hoặc máy tạo nhịp thất (ST đồng hướng hoặc ST ngược hướng &gt; 5mm).</p>
-        `);
+        `;
       }
       guideBox.innerHTML = html;
     }
 
     function finalizeEcgCase() {
       const c = CASES_ECG[currentEcgCaseIdx];
+      
       let score = 0;
       for (let i = 1; i <= 6; i++) {
         if (ecgAnswers['s' + i] === c.answers['s' + i]) score++;
       }
-
+      
       completedCasesScores.ecg[currentEcgCaseIdx] = score;
       localStorage.setItem('completedCasesScores', JSON.stringify(completedCasesScores));
       populateCaseSelector();
@@ -5828,34 +5088,24 @@
       const scoreDisplay = document.getElementById('ecgScoreDisplay');
       const scoreCommentary = document.getElementById('ecgScoreCommentary');
 
-      const isEn = currentLang === 'en';
-      scoreDisplay.textContent = `\${score} / 6 \${isEn ? 'pts' : 'điểm'}`;
-
+      scoreDisplay.textContent = `${score} / 6 điểm`;
       if (score === 6) {
         scoreCard.className = "mb-3 rounded-lg p-2.5 border border-emerald-250 bg-emerald-50 text-center";
         scoreDisplay.className = "text-lg font-black text-emerald-700";
-        scoreCommentary.textContent = isEn ? "🏆 Perfect ECG diagnosis! You are a cardiologist." : "🏆 Chẩn đoán ECG tuyệt hảo! Bạn xứng đáng là chuyên gia tim mạch.";
+        scoreCommentary.textContent = "🏆 Chẩn đoán ECG tuyệt hảo! Bạn xứng đáng là chuyên gia tim mạch.";
       } else if (score >= 3) {
         scoreCard.className = "mb-3 rounded-lg p-2.5 border border-amber-250 bg-amber-50 text-center";
         scoreDisplay.className = "text-lg font-black text-amber-700";
-        scoreCommentary.textContent = isEn ? "👍 Good job. Review details below to refine your knowledge." : "👍 Kết quả khá tốt. Hãy đối chiếu chi tiết để hoàn thiện thêm.";
+        scoreCommentary.textContent = "👍 Kết quả khá tốt. Hãy đối chiếu chi tiết để hoàn thiện thêm.";
       } else {
         scoreCard.className = "mb-3 rounded-lg p-2.5 border border-rose-250 bg-rose-50 text-center";
         scoreDisplay.className = "text-lg font-black text-rose-700";
-        scoreCommentary.textContent = isEn ? "⚠️ Read the electrophysiology explanations below carefully." : "⚠️ Vui lòng đọc kỹ giải thích điện sinh lý học phía dưới.";
+        scoreCommentary.textContent = "⚠️ Vui lòng đọc kỹ giải thích điện sinh lý học phía dưới.";
       }
 
       const bContainer = document.getElementById('ecgBreakdownContainer');
       bContainer.innerHTML = '';
-      
-      const stepLabels = isEn ? {
-        s1: { title: "Ventricular Rate", optMap: { slow_42: "Bradycardia, ~42 bpm", regular_78: "Regular, ~78 bpm", regular_82: "Regular, ~82 bpm", regular_96: "Regular, ~96 bpm", paced_72: "Paced, ~72 bpm" } },
-        s2: { title: "Heart Rhythm", optMap: { sinus: "Sinus Rhythm", sinus_wpw: "Sinus + WPW", av_block_mobitz2: "AV Block II Mobitz 2", pacemaker_undersensing: "Pacemaker Undersensing" } },
-        s3: { title: "ECG Axis", optMap: { normal: "Normal axis", left: "Left axis deviation", right: "Right axis deviation", extreme: "Extreme axis deviation" } },
-        s4: { title: "Intervals", optMap: { normal: "Normal", qrs_wide: "Wide QRS", pr_short_delta: "Short PR + Delta", pacemaker_spikes: "Abnormal Spikes" } },
-        s5: { title: "Hypertrophy", optMap: { none: "None", lvh_sokolow: "LVH (Sokolow-Lyon)", pseudo_hypertrophy: "Pseudo-hypertrophy" } },
-        s6: { title: "Ischemia/Injury", optMap: { st_elevation_anterior: "Anterolateral STEMI", lbbb_non_ischemic: "LBBB non-ischemic", pre_excitation: "Secondary ST-T (WPW)", r_on_t_risk: "Risk of R-on-T", lvh_strain: "LVH with Strain pattern" } }
-      } : {
+      const stepLabels = {
         s1: { title: "Tần số thất", optMap: { slow_42: "Chậm, ~42 l/p", regular_78: "Đều, ~78 l/p", regular_82: "Đều, ~82 l/p", regular_96: "Đều, ~96 l/p", paced_72: "Tạo nhịp, ~72 l/p" } },
         s2: { title: "Nhịp tim", optMap: { sinus: "Nhịp xoang", sinus_wpw: "Nhịp xoang + WPW", av_block_mobitz2: "Block AV II Mobitz 2", pacemaker_undersensing: "Mất cảm nhận máy tạo nhịp" } },
         s3: { title: "Trục điện tim", optMap: { normal: "Trục trung gian", left: "Trục lệch trái", right: "Trục lệch phải", extreme: "Trục vô định" } },
@@ -5869,48 +5119,47 @@
         const userVal = ecgAnswers[key];
         const correctVal = c.answers[key];
         const isCorrect = userVal === correctVal;
-        const userLabel = stepLabels[key].optMap[userVal] || (isEn ? "Not selected" : "Chưa chọn");
+        const userLabel = stepLabels[key].optMap[userVal] || "Chưa chọn";
         const correctLabel = stepLabels[key].optMap[correctVal];
 
         const div = document.createElement('div');
         div.className = 'flex items-center justify-between border-b border-slate-100 pb-1 last:border-0 last:pb-0';
         div.innerHTML = `
           <div>
-            <span class="font-bold text-slate-700">\${stepLabels[key].title}:</span>
-            <span class="text-slate-500 text-[11px]">\${userLabel}</span>
+            <span class="font-bold text-slate-700">${stepLabels[key].title}:</span>
+            <span class="text-slate-500 text-[11px]">${userLabel}</span>
           </div>
           <div class="font-bold text-[10px]">
-            \${isCorrect ? 
-              `<span class="text-emerald-600 bg-emerald-50 px-1 py-0.2 rounded border border-emerald-100">\${isEn ? 'Correct' : 'Đúng'} (✅)</span>` : 
-              `<span class="text-rose-600 bg-rose-50 px-1 py-0.2 rounded border border-rose-100">\${isEn ? 'Incorrect' : 'Sai'} (❌ \${isEn ? 'Correct:' : 'Đúng:'} \${correctLabel})</span>`
+            ${isCorrect ? 
+              `<span class="text-emerald-600 bg-emerald-50 px-1 py-0.2 rounded border border-emerald-100">Đúng (✅)</span>` : 
+              `<span class="text-rose-600 bg-rose-50 px-1 py-0.2 rounded border border-rose-100">Sai (❌ Đúng: ${correctLabel})</span>`
             }
           </div>
         `;
         bContainer.appendChild(div);
       }
 
-      document.getElementById('ecgExpertDiagnosis').textContent = isEn ? (c.diagnosis_en || translateText(c.diagnosis)) : c.diagnosis;
+      document.getElementById('ecgExpertDiagnosis').textContent = c.diagnosis;
       
       const territoryContainer = document.getElementById('ecgTerritoryContainer');
       if (c.territory) {
         territoryContainer.classList.remove('hidden');
-        document.getElementById('ecgExpertTerritory').textContent = isEn ? (c.territory_en || translateText(c.territory)) : c.territory;
+        document.getElementById('ecgExpertTerritory').textContent = c.territory;
       } else {
         territoryContainer.classList.add('hidden');
       }
-
+      
       const mContainer = document.getElementById('ecgExpertManagement');
       mContainer.innerHTML = '';
-      const managementList = isEn ? (c.management_en || c.management.map(translateText)) : c.management;
-      managementList.forEach(m => {
+      c.management.forEach(m => {
         const div = document.createElement('div');
         div.className = 'flex items-start gap-1 leading-normal mb-1';
-        div.innerHTML = `<span class="text-violet-600 font-extrabold">•</span><p>\${m}</p>`;
+        div.innerHTML = `<span class="text-violet-600 font-extrabold">•</span><p>${m}</p>`;
         mContainer.appendChild(div);
       });
 
       document.getElementById('ecgActionBtn').disabled = currentEcgCaseIdx === CASES_ECG.length - 1;
-      document.getElementById('ecgActionBtnText').textContent = isEn ? "Next Case →" : "Luyện tập ca tiếp theo →";
+      document.getElementById('ecgActionBtnText').textContent = "Luyện tập ca tiếp theo →";
       document.getElementById('ecgActionBtn').onclick = () => {
         if (currentEcgCaseIdx < CASES_ECG.length - 1) {
           loadEcgCase(currentEcgCaseIdx + 1);
